@@ -1,7 +1,3 @@
-# DialDown • Flutter edition
-
-See [Language options](LANGUAGES.md) for English, German and Turkish settings.
-
 ## Install on iPhone
 
 Your local signing changes were unavailable here. Use your existing team and bundle identifier so iOS recognizes this as the same app. The supplied project has the default com.example.dialdown identifier. Choose a different registered ID for a side-by-side test installation.
