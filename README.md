@@ -1,30 +1,10 @@
 # DialDown • Flutter edition
 
 See [Language options](LANGUAGES.md) for English, German and Turkish settings.
-The UI, navigation, forms, state and Supabase requests are implemented in Dart. The platform folders provide the standard Flutter launchers. Flutter compiles the web version to browser assets, including generated JavaScript. There is no embedded community page or WebView.
-
-## First run on your Mac
-
-1. Unzip into a new folder under ~/Development, outside iCloud Drive. Keep your working dialdown-local project as a backup. Open the folder containing this README and pubspec.yaml in VS Code.
-2. Install the Flutter extension and run these commands in the integrated terminal.
-
-```sh
-flutter pub get
-flutter run -d chrome --dart-define=DEMO=true
-```
-
-3. In Run and Debug, choose **DialDown · Demo (no database)** for editing sample screens. Choose **DialDown · Supabase** to connect to the original project. The demo skips Supabase and remote listings. Some features require a signed-in account and are only available in connected mode.
-4. To run the connected version from the terminal, use `flutter run -d chrome`. Guests can browse public content when permitted by the existing database policies. You may need to log in again. WebView sessions do not migrate automatically.
 
 ## Install on iPhone
 
 Your local signing changes were unavailable here. Use your existing team and bundle identifier so iOS recognizes this as the same app. The supplied project has the default com.example.dialdown identifier. Choose a different registered ID for a side-by-side test installation.
-
-```sh
-flutter pub get
-(cd ios && pod install)
-open ios/Runner.xcworkspace
-```
 
 In Xcode, select Runner → Signing & Capabilities. Set the team and bundle identifier for all configurations. Then run `flutter devices` followed by `flutter run --release -d DEVICE_ID`. Substitute the ID reported for your iPhone. A debug build requires Flutter or Xcode to launch on a physical iPhone.
 
@@ -67,15 +47,3 @@ Use Cmd+P in VS Code to open any file below. Press Cmd+Shift+F to search for the
 | Voting, bookmarks and badge rules | services/activity.dart |
 
 For a simple first edit, change a definition in assets/data/dictionary.json or add a scenario to assets/data/game.json. Preserve the existing field names. The game uses a zero-based correct-answer index. All 25 content collections are separate JSON files in assets/data. Saved local template edits take precedence over templates.json. Long press a template to copy it or tap to fill placeholders.
-
-## Data and verification
-
-See [DATABASE.md](DATABASE.md) before testing with real users. No migration, SQL script or service-role key is required for the supplied connection. No live database backup is included.
-
-```sh
-flutter analyze
-flutter test
-flutter test --dart-define=DEMO=true
-```
-
-The normal suite uses a mock HTTP client for Supabase. The demo suite runs offline UI checks. This project was developed with Flutter 3.32.8 and Dart 3.8.1. Native device signing, builds, real account access and platform voice support require verification on your devices.
