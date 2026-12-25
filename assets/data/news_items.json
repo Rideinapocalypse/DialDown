@@ -1,0 +1,66 @@
+[
+  {
+    "title": "Gartner: AI Will Handle 50% of Contact Center Interactions by 2027",
+    "desc": "Conversational AI adoption is projected to double over the next 18 months, reshaping agent roles.",
+    "source": "Gartner",
+    "cat": "ai",
+    "date": "Mar 2026",
+    "url": "https://www.gartner.com"
+  },
+  {
+    "title": "Agent Burnout Reaches 5-Year High",
+    "desc": "A survey of 12,000 CC agents found unrealistic AHT targets and lack of manager empathy are the top drivers of burnout.",
+    "source": "CX Network",
+    "cat": "industry",
+    "date": "Mar 2026",
+    "url": "https://www.cxnetwork.com"
+  },
+  {
+    "title": "76% of Customers Still Prefer Phone Despite AI Push",
+    "desc": "Despite massive chatbot investment, phone remains dominant for complex issues, with CSAT 34% higher than chat.",
+    "source": "CallMiner",
+    "cat": "cx",
+    "date": "Feb 2026",
+    "url": "https://callminer.com"
+  },
+  {
+    "title": "Call Center Work-From-Home: 62% of Centers Now Remote or Hybrid",
+    "desc": "Remote and hybrid models show 18% lower attrition and 12% higher CSAT compared to fully on-site centers.",
+    "source": "CC Helper",
+    "cat": "ops",
+    "date": "Jan 2026",
+    "url": "https://www.callcentrehelper.com"
+  },
+  {
+    "title": "2026 CX Trends: What Contact Center Leaders Should Act On Now",
+    "desc": "AI-assisted coaching, real-time sentiment analysis, and predictive churn detection are reshaping performance management.",
+    "source": "CX Today",
+    "cat": "cx",
+    "date": "Jan 2026",
+    "url": "https://www.cxtoday.com"
+  },
+  {
+    "title": "Speech Analytics Now Used in 71% of Enterprise Contact Centers",
+    "desc": "Real-time speech analytics adoption has surged, with AI tools now monitoring 100% of calls for compliance and coaching.",
+    "source": "CallMiner",
+    "cat": "ai",
+    "date": "Jan 2026",
+    "url": "https://callminer.com"
+  },
+  {
+    "title": "PolyAI Raises $86M to Transform Enterprise Voice AI",
+    "desc": "The conversational AI company secured $86M to expand its autonomous voice agent platform.",
+    "source": "TechCrunch",
+    "cat": "ai",
+    "date": "Feb 2026",
+    "url": "https://techcrunch.com"
+  },
+  {
+    "title": "The BPO Wake-Up Call: A Complete Guide for CX Leaders",
+    "desc": "As AI threatens to automate 40% of BPO work by 2028, outsourcing leaders must redefine their value proposition urgently.",
+    "source": "CX Today",
+    "cat": "industry",
+    "date": "Feb 2026",
+    "url": "https://www.cxtoday.com"
+  }
+]

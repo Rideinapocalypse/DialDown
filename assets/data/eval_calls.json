@@ -1,0 +1,547 @@
+[
+  {
+    "id": 1,
+    "title": "The Password Reset That Wasn't",
+    "difficulty": "easy",
+    "category": "Tech Support",
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Thank you for calling TechHelp, this is Daniel, how can I help you today?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Yes hello I need to reset my password."
+      },
+      {
+        "speaker": "agent",
+        "text": "Of course! I can help with that. Can I take your email address please?"
+      },
+      {
+        "speaker": "customer",
+        "text": "It's margaret at... wait let me find it. Hold on."
+      },
+      {
+        "speaker": "agent",
+        "text": "Take your time."
+      },
+      {
+        "speaker": "customer",
+        "text": "...I wrote it somewhere... Terry! TERRY WHERE DID I WRITE MY EMAIL"
+      },
+      {
+        "speaker": "agent",
+        "text": "No rush at all."
+      },
+      {
+        "speaker": "customer",
+        "text": "Okay I found it. It's margaret1947 at hotmail."
+      },
+      {
+        "speaker": "agent",
+        "text": "Perfect. And can I verify your date of birth?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Why do you need that? Is this a scam?"
+      },
+      {
+        "speaker": "agent",
+        "text": "Not at all, it's just for security so I know I'm speaking to the right person."
+      },
+      {
+        "speaker": "customer",
+        "text": "Well I was born in 1947. March. The 3rd. Are you writing this down?"
+      },
+      {
+        "speaker": "agent",
+        "text": "I have it, thank you. I'm sending a reset link to your email now."
+      },
+      {
+        "speaker": "customer",
+        "text": "To which email?"
+      },
+      {
+        "speaker": "agent",
+        "text": "To margaret1947 at hotmail."
+      },
+      {
+        "speaker": "customer",
+        "text": "Oh I don't use that one anymore. I use the Gmail now. Terry set it up."
+      },
+      {
+        "speaker": "agent",
+        "text": "No problem! What's the Gmail address?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I don't know. Terry set it up. TERRY WHAT'S MY GMAIL"
+      }
+    ],
+    "criteria": [
+      {
+        "id": "greeting",
+        "label": "Professional greeting",
+        "max": 10
+      },
+      {
+        "id": "patience",
+        "label": "Patience with customer",
+        "max": 25
+      },
+      {
+        "id": "verification",
+        "label": "Correct verification process",
+        "max": 20
+      },
+      {
+        "id": "empathy",
+        "label": "Empathy shown",
+        "max": 20
+      },
+      {
+        "id": "resolution",
+        "label": "Issue resolved",
+        "max": 25
+      }
+    ],
+    "verdicts": {
+      "90": "QA Legend 🏆 — You found excellence in a call that ended with a man named Terry being shouted at through a wall.",
+      "70": "Solid Agent 👍 — You recognised patience as the entire job. Daniel survived and that alone deserves points.",
+      "50": "Getting There 📋 — You docked for resolution but Terry has the email. This was never going to resolve.",
+      "0": "Needs Coaching 😬 — That agent stayed on the line while Margaret shouted at Terry. They deserve a trophy, not a PIP."
+    }
+  },
+  {
+    "id": 2,
+    "title": "The Supervisor Demand",
+    "difficulty": "medium",
+    "category": "Escalation",
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Good afternoon, Customer Care, this is Priya speaking."
+      },
+      {
+        "speaker": "customer",
+        "text": "I want to speak to your supervisor RIGHT NOW."
+      },
+      {
+        "speaker": "agent",
+        "text": "I'm sorry to hear you're frustrated. Can I ask what's happened today?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Your company charged me twice and I've been waiting three weeks for a refund."
+      },
+      {
+        "speaker": "agent",
+        "text": "I completely understand why you're upset — a three week wait is too long. Let me look into this for you right now."
+      },
+      {
+        "speaker": "customer",
+        "text": "I don't want you to look into it. I want your supervisor."
+      },
+      {
+        "speaker": "agent",
+        "text": "Of course, I can arrange that. But while I get them, would it be okay if I pulled up your account so they have everything ready?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Fine. But I'm not happy."
+      },
+      {
+        "speaker": "agent",
+        "text": "You have every right to feel that way. Account number or email?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Email. It's dave at daveconstruction dot co dot uk."
+      },
+      {
+        "speaker": "agent",
+        "text": "Got it. I can see the double charge here. Actually — I have the authority to process this refund myself right now. It would reach you in 3 to 5 days. Would that help?"
+      },
+      {
+        "speaker": "customer",
+        "text": "...You can do that?"
+      },
+      {
+        "speaker": "agent",
+        "text": "Yes, I've processed it. You'll get a confirmation email shortly."
+      },
+      {
+        "speaker": "customer",
+        "text": "Oh. Well. That's... okay then. Thank you."
+      },
+      {
+        "speaker": "agent",
+        "text": "I'm really sorry it took this long. Is there anything else I can do?"
+      },
+      {
+        "speaker": "customer",
+        "text": "No that's fine. Sorry for being rude."
+      }
+    ],
+    "criteria": [
+      {
+        "id": "greeting",
+        "label": "Professional greeting",
+        "max": 10
+      },
+      {
+        "id": "deflection",
+        "label": "Supervisor deflection handled",
+        "max": 20
+      },
+      {
+        "id": "empathy",
+        "label": "Empathy without being a pushover",
+        "max": 20
+      },
+      {
+        "id": "ownership",
+        "label": "Took ownership of the problem",
+        "max": 25
+      },
+      {
+        "id": "resolution",
+        "label": "First call resolution",
+        "max": 25
+      }
+    ],
+    "verdicts": {
+      "90": "Escalation Wizard 🧙 — Customer wanted a supervisor. Agent resolved without one. Customer apologised. This is the dream.",
+      "70": "Sharp Eye 👁️ — You spotted the deflection technique. Minus points because the 3-week wait was a failure — but Priya cleaned it up.",
+      "50": "Harsh but Fair 🤔 — You scored empathy low. But note: customer said sorry at the end. That almost never happens.",
+      "0": "Please Retake QA Training 📚 — They resolved a 3-week billing issue, avoided escalation, and made the customer apologise. Under 50%."
+    }
+  },
+  {
+    "id": 3,
+    "title": "The Muted Agent",
+    "difficulty": "hard",
+    "category": "Catastrophic",
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Hello thank you for calling, how can I—"
+      },
+      {
+        "speaker": "customer",
+        "text": "Hello? Hello are you there?"
+      },
+      {
+        "speaker": "agent",
+        "text": "Yes! I'm here, can you hear me?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I can hear you now. Yes. I need to change my address."
+      },
+      {
+        "speaker": "agent",
+        "text": "Of course. Can I take your account number?"
+      },
+      {
+        "speaker": "customer",
+        "text": "It's 447-229-0087."
+      },
+      {
+        "speaker": "agent",
+        "text": "[38 seconds of silence]"
+      },
+      {
+        "speaker": "customer",
+        "text": "Hello?"
+      },
+      {
+        "speaker": "agent",
+        "text": "[22 more seconds of silence]"
+      },
+      {
+        "speaker": "customer",
+        "text": "HELLO? IS ANYONE THERE?"
+      },
+      {
+        "speaker": "agent",
+        "text": "Sorry! Sorry, I'm so sorry. I was on mute."
+      },
+      {
+        "speaker": "customer",
+        "text": "You were on mute for a whole minute?!"
+      },
+      {
+        "speaker": "agent",
+        "text": "I'm really, really sorry. I was trying to find your account and I... yes. I was on mute."
+      },
+      {
+        "speaker": "customer",
+        "text": "What were you doing?"
+      },
+      {
+        "speaker": "agent",
+        "text": "I was... looking up your account."
+      },
+      {
+        "speaker": "customer",
+        "text": "In silence."
+      },
+      {
+        "speaker": "agent",
+        "text": "Yes. In silence. I'm very sorry."
+      },
+      {
+        "speaker": "customer",
+        "text": "Right. Can we just change my address please."
+      },
+      {
+        "speaker": "agent",
+        "text": "Absolutely. What's the new address?"
+      }
+    ],
+    "criteria": [
+      {
+        "id": "opening",
+        "label": "Clean call opening",
+        "max": 15
+      },
+      {
+        "id": "communication",
+        "label": "Keeping customer informed",
+        "max": 30
+      },
+      {
+        "id": "recovery",
+        "label": "Recovery from mistake",
+        "max": 25
+      },
+      {
+        "id": "deadair",
+        "label": "Dead air management",
+        "max": 20
+      },
+      {
+        "id": "resolution",
+        "label": "Issue eventually resolved",
+        "max": 10
+      }
+    ],
+    "verdicts": {
+      "90": "Generous Soul 😇 — You gave high marks despite 60 seconds of dead air. You have been on mute before and you understand.",
+      "70": "Balanced Scorer ⚖️ — The mute was bad. The recovery was honest. The customer stayed on. The address will be changed. Success.",
+      "50": "Tough Love School 💪 — You scored dead air hard. Correct. But the agent owned it without excuses. Points for honesty.",
+      "0": "QA Terminator 🤖 — One minute of dead air, scored zero. You are not wrong. But somewhere an agent knows exactly how this felt."
+    }
+  },
+  {
+    "id": 4,
+    "title": "The Script Hostage",
+    "difficulty": "medium",
+    "category": "Compliance",
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Thank you for contacting Premier Solutions, my name is James, I hope you are having a wonderful day today, how may I assist you with your query on this fine afternoon?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Uh. Hi. My internet is down."
+      },
+      {
+        "speaker": "agent",
+        "text": "I'm so sorry to hear that your internet is not functioning as expected today. I completely understand how frustrating it must be to experience connectivity issues and I want to assure you that you have reached the right department and I am here to help."
+      },
+      {
+        "speaker": "customer",
+        "text": "...okay. Can you just fix it?"
+      },
+      {
+        "speaker": "agent",
+        "text": "Absolutely! Before we proceed may I please take a moment to verify your account details for security purposes?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Yes. Fine."
+      },
+      {
+        "speaker": "agent",
+        "text": "Wonderful! Could I please have your full name as it appears on the account?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Steve."
+      },
+      {
+        "speaker": "agent",
+        "text": "Thank you so much Steve! And could I also have your date of birth?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Why does fixing my internet require my date of birth?"
+      },
+      {
+        "speaker": "agent",
+        "text": "I completely understand your concern Steve and I want to assure you that this is purely for the purposes of account verification in line with our security policy."
+      },
+      {
+        "speaker": "customer",
+        "text": "Can you just restart the line from your end or something?"
+      },
+      {
+        "speaker": "agent",
+        "text": "I would be more than happy to assist with that however I am first required to verify your identity in order to proceed."
+      },
+      {
+        "speaker": "customer",
+        "text": "It's been three minutes. My date of birth is the fifth of June 1981."
+      },
+      {
+        "speaker": "agent",
+        "text": "Wonderful! Thank you so much for your patience Steve. I'll now proceed to investigate the issue with your connectivity."
+      }
+    ],
+    "criteria": [
+      {
+        "id": "greeting",
+        "label": "Greeting (not a novel)",
+        "max": 15
+      },
+      {
+        "id": "natural",
+        "label": "Natural conversation flow",
+        "max": 30
+      },
+      {
+        "id": "efficiency",
+        "label": "Time efficiency",
+        "max": 25
+      },
+      {
+        "id": "empathy",
+        "label": "Genuine vs scripted empathy",
+        "max": 20
+      },
+      {
+        "id": "resolution",
+        "label": "Progress toward resolution",
+        "max": 10
+      }
+    ],
+    "verdicts": {
+      "90": "Script Defender 📜 — You scored this high. You believe in the script. You have said I completely understand 400 times and will say it 400 more.",
+      "70": "Nuanced View 🎭 — James followed the script perfectly. James also took 3 minutes to learn Steve's name. Both things are true.",
+      "50": "The Real QA 🔍 — Wonderful is not a feeling. It is a sound a human makes when following a flowchart. You scored correctly.",
+      "0": "Anti-Script Revolutionary ✊ — James said Wonderful five times. James is trapped in a script and you have correctly identified his prison."
+    }
+  },
+  {
+    "id": 5,
+    "title": "The Call That Went Somewhere Else",
+    "difficulty": "easy",
+    "category": "Unexpected",
+    "transcript": [
+      {
+        "speaker": "agent",
+        "text": "Good morning, Riverside Insurance, this is Chloe."
+      },
+      {
+        "speaker": "customer",
+        "text": "Yes hello, I need to report a claim."
+      },
+      {
+        "speaker": "agent",
+        "text": "Of course, I can help with that. What type of claim are you making today?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Car. Someone reversed into me at Tesco."
+      },
+      {
+        "speaker": "agent",
+        "text": "I'm sorry to hear that. Were you or anyone else injured?"
+      },
+      {
+        "speaker": "customer",
+        "text": "No no, just the car. Although I did drop my sandwich."
+      },
+      {
+        "speaker": "agent",
+        "text": "Oh no. What kind of sandwich?"
+      },
+      {
+        "speaker": "customer",
+        "text": "Prawn mayo. On the floor of the Tesco car park. You can imagine."
+      },
+      {
+        "speaker": "agent",
+        "text": "That is genuinely awful. I'm sorry."
+      },
+      {
+        "speaker": "customer",
+        "text": "Twenty-three years I've been with you and that sandwich was the worst part of the whole thing."
+      },
+      {
+        "speaker": "agent",
+        "text": "Right, so — car damage, no injuries, prawn mayo casualty. Let me pull up your policy."
+      },
+      {
+        "speaker": "customer",
+        "text": "She didn't even stop you know. Just drove off."
+      },
+      {
+        "speaker": "agent",
+        "text": "Did you get her plate?"
+      },
+      {
+        "speaker": "customer",
+        "text": "I did! Because I had nothing else to do while standing over my sandwich."
+      },
+      {
+        "speaker": "agent",
+        "text": "Silver lining. Okay I have your policy here — you're fully comprehensive so this is all covered."
+      },
+      {
+        "speaker": "customer",
+        "text": "Oh good. Do you cover sandwiches?"
+      },
+      {
+        "speaker": "agent",
+        "text": "...I will check the policy wording and get back to you on that."
+      }
+    ],
+    "criteria": [
+      {
+        "id": "greeting",
+        "label": "Professional opening",
+        "max": 10
+      },
+      {
+        "id": "rapport",
+        "label": "Rapport building (sandwich acknowledged)",
+        "max": 30
+      },
+      {
+        "id": "process",
+        "label": "Claim process followed",
+        "max": 25
+      },
+      {
+        "id": "humor",
+        "label": "Appropriate use of humour",
+        "max": 20
+      },
+      {
+        "id": "resolution",
+        "label": "Claim progressed",
+        "max": 15
+      }
+    ],
+    "verdicts": {
+      "90": "Human Being of the Year 🥪 — The customer lost their prawn mayo on a cold car park floor. Empathy was the only correct move.",
+      "70": "Solid Score 📊 — A professional who kept the call on track while also being a person. The sandwich question was a beautiful risk.",
+      "50": "Mixed Feelings 🤷 — Not sure about the sandwich detour. But the customer called it the worst part. Ignoring it would have been inhuman.",
+      "0": "No Fun Allowed 🚫 — The agent helped a loyal customer, got the plate number, confirmed full cover, and considered sandwich insurance. You scored this low. Who hurt you?"
+    }
+  }
+]

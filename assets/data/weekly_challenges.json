@@ -1,0 +1,58 @@
+[
+  {
+    "week": 1,
+    "emoji": "🔥",
+    "title": "De-escalation of the week",
+    "prompt": "Share the one phrase or technique that saved your most difficult call this week. What did you say that actually worked?",
+    "tag": "AHTsurvivor"
+  },
+  {
+    "week": 2,
+    "emoji": "📋",
+    "title": "Template of the week",
+    "prompt": "What is the one response template you could not live without? Share the exact wording and explain why it works.",
+    "tag": "ScriptKiller"
+  },
+  {
+    "week": 3,
+    "emoji": "🔇",
+    "title": "Silent call story",
+    "prompt": "Have you ever stayed on the line for a customer who could not speak? Tell us what happened and what you did.",
+    "tag": "SilentCalls"
+  },
+  {
+    "week": 4,
+    "emoji": "🎵",
+    "title": "Hold music confession",
+    "prompt": "What song or sound has your CC conditioned you to have a physical reaction to? Bonus points for recreating it in text.",
+    "tag": "HoldMusicPTSD"
+  },
+  {
+    "week": 5,
+    "emoji": "📅",
+    "title": "WFM survival tip",
+    "prompt": "What is your best trick for surviving a broken schedule, last-minute shift change, or impossible shrinkage target?",
+    "tag": "WFMwoes"
+  },
+  {
+    "week": 6,
+    "emoji": "🔍",
+    "title": "QA hot take",
+    "prompt": "What is the most controversial thing you believe about call quality scoring? Share your honest opinion.",
+    "tag": "QAfeedback"
+  },
+  {
+    "week": 7,
+    "emoji": "🌱",
+    "title": "Advice to your first-day self",
+    "prompt": "What is the one thing you wish someone had told you on your first day in a call center? New agents need to hear this.",
+    "tag": "AHTsurvivor"
+  },
+  {
+    "week": 8,
+    "emoji": "🏆",
+    "title": "Your best call ever",
+    "prompt": "Describe the call you are most proud of in your CC career. What happened and why does it still matter to you?",
+    "tag": "SilentCalls"
+  }
+]

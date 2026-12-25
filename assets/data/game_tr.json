@@ -1,0 +1,142 @@
+[
+  {
+    "caller": "Margaret, 68",
+    "anger": "low",
+    "issue": "20 yıldır müşterinizim. Faturam 5 dolar arttı.",
+    "q": "İlk tepkin ne olur?",
+    "opts": [
+      "Hemen iade teklif ederim",
+      "Sadakati için teşekkür eder, anlayış gösterir ve incelerim",
+      "Kampanyaları anlatırım",
+      "Fatura birimine aktarırım"
+    ],
+    "correct": 1,
+    "fb": "Çözüm sunmadan önce müşterinin bağlılığına değer verdiğini göster."
+  },
+  {
+    "caller": "Dave, 34",
+    "anger": "high",
+    "issue": "Bu ÜÇÜNCÜ arayışım! HEMEN iptal etmek istiyorum.",
+    "q": "Önce ne yaparsın?",
+    "opts": [
+      "Hemen üst birime aktaracağıma söz veririm",
+      "Sözünü kesmeden dinler, anlayış gösteririm",
+      "İptal birimine aktarırım",
+      "İptal politikasını anlatırım"
+    ],
+    "correct": 1,
+    "fb": "Müşterinin sözünü kesmek gerginliği artırabilir. Önce dinle."
+  },
+  {
+    "caller": "Priya, 29",
+    "anger": "low",
+    "issue": "Geçen salı yaptığım ödeme ulaştı mı?",
+    "q": "En hızlı yol hangisi?",
+    "opts": [
+      "Tüm hesap bilgilerini isterim",
+      "Hesabı açar, kimliği doğrular ve ödemeyi teyit ederim",
+      "Teyit sonrası satış yaparım",
+      "İnternetten kontrol etmesini öneririm"
+    ],
+    "correct": 1,
+    "fb": "Kimliği doğrula ve ödemeyi hemen kontrol et."
+  },
+  {
+    "caller": "Ron, 52",
+    "anger": "med",
+    "issue": "Sitenizdeki fiyatla faturamdaki tutar farklı.",
+    "q": "Nasıl yanıt verirsin?",
+    "opts": [
+      "Düşük fiyatı hemen uygularım",
+      "Farkı kabul eder, ikisini de inceler ve açıklarım",
+      "Web ekibini suçlarım",
+      "Üst birime aktarırım"
+    ],
+    "correct": 1,
+    "fb": "İncelemeden fiyat sözü verme."
+  },
+  {
+    "caller": "Bilinmiyor",
+    "anger": "low",
+    "issue": "Tamamen sessiz. İki kez merhaba dedin.",
+    "q": "Ne yaparsın?",
+    "opts": [
+      "Kapatırım",
+      "Hatta kalır, duyuyorsa bir tuşa basmasını isterim",
+      "Sürekli orada mısınız diye sorarım",
+      "Hemen aktarırım"
+    ],
+    "correct": 1,
+    "fb": "Acil bir durum olabilir. Hatta kal ve sakin konuş."
+  },
+  {
+    "caller": "Sandra, 41",
+    "anger": "med",
+    "issue": "HEMEN bir yöneticiyle görüşmek istiyorum.",
+    "q": "En uygun yaklaşım nedir?",
+    "opts": [
+      "Bekletip yönetici ararım",
+      "Yöneticilerin müsait olmadığını söylerim",
+      "Yetkimi açıklar ve nasıl yardımcı olabileceğime bakarım",
+      "Yöneticinin de aynı şeyi söyleyeceğini belirtirim"
+    ],
+    "correct": 2,
+    "fb": "Hangi konularda yardımcı olabileceğini açıkla."
+  },
+  {
+    "caller": "Tom, 25",
+    "anger": "low",
+    "issue": "Paketimi yükseltirsem indirimim devam eder mi?",
+    "q": "Yanıtı bilmiyorsun. Ne dersin?",
+    "opts": [
+      "Tahmin edeyim.",
+      "Hayır, mümkün değil.",
+      "Güzel soru. Hesabınızı ve tekliflerimizi kontrol edeyim.",
+      "Haber vermeden bekletirim"
+    ],
+    "correct": 2,
+    "fb": "Tarife bilgilerini tahmin etme. Kontrol et."
+  },
+  {
+    "caller": "Helen, 77",
+    "anger": "low",
+    "issue": "Bu uygulamayı bir türlü kullanamıyorum.",
+    "q": "Nasıl yardımcı olursun?",
+    "opts": [
+      "Torununa sormasını öneririm",
+      "Basit bir dille adım adım anlatırım",
+      "E-posta gönderirim",
+      "Teknik desteğe aktarırım"
+    ],
+    "correct": 1,
+    "fb": "Sabırlı ol ve sade konuş."
+  },
+  {
+    "caller": "Alex, 38",
+    "anger": "high",
+    "issue": "47 DAKİKADIR bekliyorum. Bu kabul edilemez!",
+    "q": "İlk ne söylersin?",
+    "opts": [
+      "Yoğunluğu anlatırım",
+      "İçtenlikle özür diler ve nasıl yardımcı olabileceğimi sorarım",
+      "Benim kontrolümde olmadığını söylerim",
+      "Hemen indirim öneririm"
+    ],
+    "correct": 1,
+    "fb": "Savunmaya geçmeden sorumluluk al."
+  },
+  {
+    "caller": "Carlos, 44",
+    "anger": "med",
+    "issue": "Üç gündür hizmet alamıyorum. Telafi istiyorum.",
+    "q": "Ne yaparsın?",
+    "opts": [
+      "Reddederim",
+      "En yüksek telafiyi vadederim",
+      "Etkisini kabul eder, inceler, kuralları açıklar ve işlem yaparım",
+      "Yazılı şikâyet isterim"
+    ],
+    "correct": 2,
+    "fb": "Durumu incele. Tutamayacağın sözler verme."
+  }
+]

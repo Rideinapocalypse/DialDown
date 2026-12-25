@@ -1,0 +1,142 @@
+[
+  {
+    "caller": "Margaret, 68",
+    "anger": "low",
+    "issue": "Seit 20 Jahren bin ich Kunde, und jetzt zahle ich 5 Dollar mehr.",
+    "q": "Wie beginnst du?",
+    "opts": [
+      "Sofort eine Gutschrift anbieten",
+      "Für die Treue danken, Verständnis zeigen und nachsehen",
+      "Aktionen vorstellen",
+      "An die Buchhaltung weiterleiten"
+    ],
+    "correct": 1,
+    "fb": "Würdige zuerst die langjährige Treue."
+  },
+  {
+    "caller": "Dave, 34",
+    "anger": "high",
+    "issue": "Das ist mein DRITTER Anruf! Ich will JETZT kündigen.",
+    "q": "Was tust du zuerst?",
+    "opts": [
+      "Sofortige Eskalation versprechen",
+      "Ausreden lassen und Verständnis zeigen",
+      "An die Kundenbindung weiterleiten",
+      "Die Kündigungsregeln erklären"
+    ],
+    "correct": 1,
+    "fb": "Lass den Kunden ausreden. Unterbrechungen können den Ärger verstärken."
+  },
+  {
+    "caller": "Priya, 29",
+    "anger": "low",
+    "issue": "Ist meine Zahlung vom letzten Dienstag eingegangen?",
+    "q": "Was geht am schnellsten?",
+    "opts": [
+      "Alle Kontodaten erfragen",
+      "Konto öffnen, Identität prüfen, Zahlung bestätigen",
+      "Danach etwas verkaufen",
+      "Auf die Website verweisen"
+    ],
+    "correct": 1,
+    "fb": "Prüfe die Identität und bestätige die Zahlung direkt."
+  },
+  {
+    "caller": "Ron, 52",
+    "anger": "med",
+    "issue": "Auf der Website steht ein anderer Preis als auf der Rechnung.",
+    "q": "Wie reagierst du?",
+    "opts": [
+      "Den günstigeren Preis zusagen",
+      "Abweichung anerkennen, beides prüfen und erklären",
+      "Dem Webteam die Schuld geben",
+      "Sofort eskalieren"
+    ],
+    "correct": 1,
+    "fb": "Prüfe die Angaben vor jeder Zusage."
+  },
+  {
+    "caller": "Unbekannt",
+    "anger": "low",
+    "issue": "Stille. Du hast schon zweimal Hallo gesagt.",
+    "q": "Was tust du?",
+    "opts": [
+      "Auflegen",
+      "Dranbleiben und um einen Tastendruck bitten",
+      "Immer wieder fragen, ob jemand da ist",
+      "Sofort weiterleiten"
+    ],
+    "correct": 1,
+    "fb": "Es könnte ein Notfall sein. Bleib ruhig in der Leitung."
+  },
+  {
+    "caller": "Sandra, 41",
+    "anger": "med",
+    "issue": "Ich will SOFORT die Leitung sprechen.",
+    "q": "Wie reagierst du?",
+    "opts": [
+      "Warten lassen und die Leitung suchen",
+      "Sagen, dass niemand erreichbar ist",
+      "Die eigene Zuständigkeit erklären und Hilfe anbieten",
+      "Sagen, die Leitung werde dasselbe sagen"
+    ],
+    "correct": 2,
+    "fb": "Erkläre, was du selbst tun kannst."
+  },
+  {
+    "caller": "Tom, 25",
+    "anger": "low",
+    "issue": "Behalte ich beim Wechsel meinen Aktionspreis?",
+    "q": "Du weißt es nicht. Was sagst du?",
+    "opts": [
+      "Ich rate mal.",
+      "Nein, das geht nicht.",
+      "Gute Frage. Ich prüfe Ihr Konto und unsere Angebote.",
+      "Ohne Ankündigung warten lassen"
+    ],
+    "correct": 2,
+    "fb": "Rate nicht. Prüfe die Tarifdetails."
+  },
+  {
+    "caller": "Helen, 77",
+    "anger": "low",
+    "issue": "Ich komme mit dieser App nicht zurecht.",
+    "q": "Wie hilfst du?",
+    "opts": [
+      "An den Enkel verweisen",
+      "In einfachen Worten Schritt für Schritt erklären",
+      "Eine E-Mail schicken",
+      "An die Technik abgeben"
+    ],
+    "correct": 1,
+    "fb": "Erkläre geduldig und verständlich."
+  },
+  {
+    "caller": "Alex, 38",
+    "anger": "high",
+    "issue": "Ich war 47 MINUTEN in der Warteschleife! Das ist inakzeptabel.",
+    "q": "Was sagst du zuerst?",
+    "opts": [
+      "Das Anrufvolumen erklären",
+      "Ehrlich entschuldigen, Verantwortung übernehmen und Hilfe anbieten",
+      "Sagen, dass du nichts dafür kannst",
+      "Sofort Rabatt anbieten"
+    ],
+    "correct": 1,
+    "fb": "Übernimm Verantwortung, statt dich zu rechtfertigen."
+  },
+  {
+    "caller": "Carlos, 44",
+    "anger": "med",
+    "issue": "Seit drei Tagen funktioniert nichts. Ich möchte eine Entschädigung.",
+    "q": "Was tust du?",
+    "opts": [
+      "Ablehnen",
+      "Die höchste Entschädigung versprechen",
+      "Auswirkungen anerkennen, prüfen, Regeln erklären und handeln",
+      "Zur schriftlichen Beschwerde auffordern"
+    ],
+    "correct": 2,
+    "fb": "Prüfe den Sachverhalt und versprich nur, was du halten kannst."
+  }
+]

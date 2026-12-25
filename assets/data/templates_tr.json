@@ -1,0 +1,117 @@
+[
+  {
+    "id": 1,
+    "name": "Fatura hatası için özür",
+    "cat": "apology",
+    "channels": {
+      "email": true,
+      "phone": true,
+      "chat": true
+    },
+    "tags": [
+      "billing",
+      "refund"
+    ],
+    "body": "Merhaba [Ad],\n\nFatura hatası için özür dilerim. [Sorun] konusunda hatayı doğruladım ve [Adımlar] işlemlerini başlattım. Düzeltmeyi 3–5 iş günü içinde görebilirsiniz.\n\nSaygılarımla,\n[Temsilci adı]"
+  },
+  {
+    "id": 2,
+    "name": "Ek bilgi talebi",
+    "cat": "info",
+    "channels": {
+      "email": true,
+      "phone": false,
+      "chat": true
+    },
+    "tags": [
+      "info",
+      "verification"
+    ],
+    "body": "Merhaba [Ad],\n\n[Konu] hakkında bize ulaştığınız için teşekkür ederim. Size yardımcı olabilmem için şu bilgilere ihtiyacım var:\n1. [Bilgi 1]\n2. [Bilgi 2]\n\nSaygılarımla,\n[Temsilci adı]"
+  },
+  {
+    "id": 3,
+    "name": "Uzman ekibe aktarım",
+    "cat": "escalation",
+    "channels": {
+      "email": true,
+      "phone": false,
+      "chat": false
+    },
+    "tags": [
+      "escalation"
+    ],
+    "body": "Merhaba [Ad],\n\n[Konu] ile ilgili talebinizi uzman ekibimize aktarıyorum. Takip numaranız [Numara]. Ekibimiz [Süre] içinde size ulaşacak.\n\nSaygılarımla,\n[Temsilci adı]"
+  },
+  {
+    "id": 4,
+    "name": "Çözüm sonrası takip",
+    "cat": "followup",
+    "channels": {
+      "email": true,
+      "phone": true,
+      "chat": false
+    },
+    "tags": [
+      "follow-up"
+    ],
+    "body": "Merhaba [Ad],\n\n[Tarih] tarihinde çözülen [Konu] ile ilgili size tekrar ulaşmak istedim. Her şey beklendiği gibi çalışıyor mu?\n\nSaygılarımla,\n[Temsilci adı]"
+  },
+  {
+    "id": 5,
+    "name": "Görüşmeyi sonlandırma",
+    "cat": "closing",
+    "channels": {
+      "email": false,
+      "phone": true,
+      "chat": true
+    },
+    "tags": [
+      "closing"
+    ],
+    "body": "[Ad], görüşmemizi bitirmeden önce özetleyeyim: [Özet]. Başka bir konuda yardımcı olabilir miyim? Bize ulaştığınız için teşekkürler. İyi günler!"
+  },
+  {
+    "id": 6,
+    "name": "Kısa süre bekletme",
+    "cat": "hold",
+    "channels": {
+      "email": false,
+      "phone": true,
+      "chat": false
+    },
+    "tags": [
+      "hold"
+    ],
+    "body": "[Ad], sizi en fazla [Süre] kadar bekletebilir miyim?\n\nSabrınız için teşekkür ederim. Kontrol ettiğimde şu sonuca ulaştım: [Sonuç]."
+  },
+  {
+    "id": 7,
+    "name": "Kesinti için özür",
+    "cat": "apology",
+    "channels": {
+      "email": true,
+      "phone": true,
+      "chat": true
+    },
+    "tags": [
+      "outage",
+      "service"
+    ],
+    "body": "Merhaba [Ad],\n\n[Tarih] tarihindeki hizmet kesintisi için özür dilerim. Kesintinin nedeni [Açıklama] idi. Telafi olarak [Telafi] sunmak istiyoruz.\n\nSaygılarımla,\n[Temsilci adı]"
+  },
+  {
+    "id": 8,
+    "name": "Sohbeti aktarma",
+    "cat": "hold",
+    "channels": {
+      "email": false,
+      "phone": false,
+      "chat": true
+    },
+    "tags": [
+      "transfer"
+    ],
+    "body": "Merhaba [Ad]! [Konu] ile ilgili sizi [Bölüm] biriminden [Çalışan adı] ile görüştürüyorum. Tekrar anlatmanıza gerek kalmaması için tüm bilgileri paylaştım."
+  }
+]

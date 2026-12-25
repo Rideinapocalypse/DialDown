@@ -1,0 +1,47 @@
+[
+  {
+    "username": "ahtavcisi_ayse",
+    "role": "agent-inbound",
+    "color": "#e05252",
+    "bio": "7 yıllık inbound deneyimi. İstanbul'da bir çağrı merkezinde çalışıyorum. Zor müşteriler konusunda ustalaştım — empati her şeydir.",
+    "joined": "Oca 2023",
+    "location": "İstanbul, Türkiye",
+    "tenure": "7 yıl inbound"
+  },
+  {
+    "username": "wfm_ustasi",
+    "role": "wfm",
+    "color": "#52a8e0",
+    "bio": "WFM Analisti. Erlang C benim dilim, shrinkage benim düşmanım. Türkiye'de çağrı merkezi planlaması üzerine 6 yıl tecrübe edindim.",
+    "joined": "Mar 2022",
+    "location": "Ankara, Türkiye",
+    "tenure": "6 yıl WFM"
+  },
+  {
+    "username": "kalite_kral",
+    "role": "qa",
+    "color": "#e0b452",
+    "bio": "QA Uzmanı. Her çağrı bir veri noktası, her puan bir hikaye. Kalibrasyon seanslarını sever, 'anlıyorum' gibi klişe ifadeleri sevmem.",
+    "joined": "Şub 2021",
+    "location": "İzmir, Türkiye",
+    "tenure": "8 yıl QA"
+  },
+  {
+    "username": "ekip_lideri_emre",
+    "role": "team-lead",
+    "color": "#52e08a",
+    "bio": "14 kişilik takımı yönetiyorum. Koçluk yapmak sabah kahvem kadar olmazsa olmaz. Burn-out'a karşı savaşıyorum, ekibim için.",
+    "joined": "Nis 2022",
+    "location": "İstanbul, Türkiye",
+    "tenure": "4 yıl TL"
+  },
+  {
+    "username": "uzaktan_uzman",
+    "role": "agent-inbound",
+    "color": "#a852e0",
+    "bio": "Tamamen uzaktan çalışan müşteri temsilcisi. Evden mükemmel CSAT almak mümkün — ispat ettim. Türkiye'nin en iyi remote setup'ı bende.",
+    "joined": "Haz 2023",
+    "location": "Türkiye (Uzaktan)",
+    "tenure": "3 yıl uzaktan"
+  }
+]

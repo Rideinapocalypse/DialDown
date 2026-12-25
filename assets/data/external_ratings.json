@@ -1,0 +1,44 @@
+{
+  "Concentrix": {
+    "glassdoor": 3.9,
+    "reviews": 56741,
+    "recommend": 76,
+    "source_url": "https://www.glassdoor.com/Reviews/Concentrix-Reviews-E31549.htm"
+  },
+  "Teleperformance": {
+    "glassdoor": 4.0,
+    "reviews": 72273,
+    "recommend": 72,
+    "source_url": "https://www.glassdoor.com/Reviews/Teleperformance-Reviews-E9779.htm"
+  },
+  "Foundever": {
+    "glassdoor": 3.4,
+    "reviews": 12400,
+    "recommend": 58,
+    "source_url": "https://www.glassdoor.com/Reviews/Foundever-Reviews-E40461.htm"
+  },
+  "TTEC": {
+    "glassdoor": 3.5,
+    "reviews": 8200,
+    "recommend": 60,
+    "source_url": "https://www.glassdoor.com/Reviews/TTEC-Reviews-E1646.htm"
+  },
+  "Alorica": {
+    "glassdoor": 3.3,
+    "reviews": 14500,
+    "recommend": 55,
+    "source_url": "https://www.glassdoor.com/Reviews/Alorica-Reviews-E17814.htm"
+  },
+  "Vodafone Turkey": {
+    "glassdoor": 4.1,
+    "reviews": 3200,
+    "recommend": 78,
+    "source_url": "https://www.glassdoor.com/Reviews/Vodafone-Reviews-E10840.htm"
+  },
+  "Trendyol": {
+    "glassdoor": 4.4,
+    "reviews": 1800,
+    "recommend": 86,
+    "source_url": "https://www.glassdoor.com/Reviews/Trendyol-Reviews-E2560695.htm"
+  }
+}

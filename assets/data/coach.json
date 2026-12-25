@@ -1,0 +1,58 @@
+[
+  {
+    "topic": "Opening the Call",
+    "coach": "Karen",
+    "title": "Senior QA Specialist · 12 years CC",
+    "message": "Right, let's talk about your call openings. I pulled last week's recordings. You're saying 'Hello?' like you're surprised anyone called. They called. That's the whole thing. They called.",
+    "tip": "Try this: 'Thank you for calling [Company], this is [Name], how can I help you today?' Warm, clear, professional. Practice it until it doesn't sound like you're reading it off a post-it note."
+  },
+  {
+    "topic": "Handling Dead Air",
+    "coach": "Marcus",
+    "title": "Team Leader · 8 years CC",
+    "message": "Dead air is the enemy. Not the customer, not Monday shifts, not the CRM crashing again — dead air. When you go quiet for more than 5 seconds without saying anything, the customer assumes you've hung up, given up, or died.",
+    "tip": "Narrate while you work: 'I'm just pulling up your account now, bear with me one moment.' It's awkward at first. Do it anyway. Your CSAT will thank you."
+  },
+  {
+    "topic": "Empathy Statements",
+    "coach": "Karen",
+    "title": "Senior QA Specialist · 12 years CC",
+    "message": "I need you to stop saying 'I understand' on every single call. You said it fourteen times in one call. The customer noticed. They said so in the survey. They said, and I quote, 'the agent kept saying they understood but clearly didn't'.",
+    "tip": "Use specific empathy: 'That must have been really frustrating, especially after waiting that long.' Mirror their specific situation back to them. It's the difference between a script and an actual human being on the phone."
+  },
+  {
+    "topic": "Call Control",
+    "coach": "Diana",
+    "title": "Operations Manager · 15 years CC",
+    "message": "Call control doesn't mean being rude. It means guiding the conversation toward a resolution without letting it become a therapy session or a debate. You're allowed to redirect. You're expected to redirect.",
+    "tip": "Try: 'I completely understand, and what I'd like to do is...' — this validates them AND moves things forward. The customer feels heard. You keep your AHT. Everyone wins. Except maybe the customer who wanted to vent for 40 minutes."
+  },
+  {
+    "topic": "Closing the Call",
+    "coach": "Marcus",
+    "title": "Team Leader · 8 years CC",
+    "message": "Your call closings are... fine. They're fine. That's the problem. Fine doesn't get CSAT. Fine doesn't get you CC Agent of the Week. A good close makes the customer feel like everything's sorted, even when it sort of isn't yet.",
+    "tip": "Always summarise: 'So just to confirm, I've done X, you'll receive Y by Z. Is there anything else I can help you with?' Then wait. Don't rush the farewell. Let them feel done before you feel done."
+  },
+  {
+    "topic": "Irate Customers",
+    "coach": "Karen",
+    "title": "Senior QA Specialist · 12 years CC",
+    "message": "An irate customer is not shouting at you. They're shouting at the situation, the company, and the universe in general. You just happen to be there. This is important. It's not personal. It feels personal. It isn't.",
+    "tip": "Lower your own voice slightly when they raise theirs. It's counterintuitive and it works every time. A calm voice is contagious. Also: never say 'calm down'. Ever. Write it on your hand if needed."
+  },
+  {
+    "topic": "After Call Work",
+    "coach": "Diana",
+    "title": "Operations Manager · 15 years CC",
+    "message": "Your ACW time is... interesting. Not bad, not good — interesting. Some of your calls have 30 seconds of ACW and some have 8 minutes. I've listened to enough of your calls to know 8 minutes of ACW after a billing query is not the system. It's something else.",
+    "tip": "Build a post-call routine: update CRM first, then send any follow-ups, then close the ticket. Same order every time. Muscle memory reduces ACW and prevents mistakes. Also — and I say this kindly — put down your phone."
+  },
+  {
+    "topic": "Handling Silence from Customers",
+    "coach": "Marcus",
+    "title": "Team Leader · 8 years CC",
+    "message": "Sometimes customers go quiet. Could be shock, could be they're looking something up, could be they've put YOU on hold without telling you. This happens. Do not panic. Do not hang up.",
+    "tip": "After 10 seconds of silence: 'Are you still with me?' After 20 seconds: 'Just checking you can still hear me.' After 30 seconds: follow your safeguarding protocol if needed. Silence can mean many things. Staying present costs you nothing."
+  }
+]

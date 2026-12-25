@@ -1,0 +1,58 @@
+[
+  {
+    "topic": "Gesprächseröffnung",
+    "coach": "Karen",
+    "title": "QA-Fachkraft · 12 Jahre Erfahrung",
+    "message": "Eine klare Begrüßung gibt Orientierung. Nenne das Unternehmen, stelle dich vor und frage nach dem Anliegen.",
+    "tip": "Übe laut: „Willkommen bei [Firma], mein Name ist [Name]. Wie kann ich Ihnen helfen?“"
+  },
+  {
+    "topic": "Stille vermeiden",
+    "coach": "Marcus",
+    "title": "Teamleitung · 8 Jahre Erfahrung",
+    "message": "Wenn du etwas nachsiehst, weiß die Person am Telefon nicht, ob du noch da bist.",
+    "tip": "„Ich öffne gerade Ihr Kundenkonto. Einen kleinen Moment bitte.“"
+  },
+  {
+    "topic": "Einfühlsam reagieren",
+    "coach": "Karen",
+    "title": "QA-Fachkraft · 12 Jahre Erfahrung",
+    "message": "Zeige, dass du die konkreten Folgen des Problems verstanden hast.",
+    "tip": "„Sie mussten dafür schon dreimal anrufen. Das ist wirklich ärgerlich.“"
+  },
+  {
+    "topic": "Gespräch steuern",
+    "coach": "Diana",
+    "title": "Betriebsleitung · 15 Jahre Erfahrung",
+    "message": "Fasse das Anliegen zusammen und bringe das Gespräch mit einer kurzen Frage zum nächsten Schritt.",
+    "tip": "„Damit ich das prüfen kann, nennen Sie mir bitte das Rechnungsdatum.“"
+  },
+  {
+    "topic": "Gesprächsabschluss",
+    "coach": "Marcus",
+    "title": "Teamleitung · 8 Jahre Erfahrung",
+    "message": "Die letzten Sekunden entscheiden darüber, ob der nächste Schritt klar ist.",
+    "tip": "Fasse die Lösung zusammen, nenne die Frist und frage, ob noch etwas offen ist."
+  },
+  {
+    "topic": "Verärgerte Kunden",
+    "coach": "Karen",
+    "title": "QA-Fachkraft · 12 Jahre Erfahrung",
+    "message": "Bleib ruhig und lass die Person ausreden. Erkenne den Ärger an, bevor du die Lösung erläuterst.",
+    "tip": "„Ich verstehe, wie dringend das ist. Ich prüfe jetzt, was wir heute tun können.“"
+  },
+  {
+    "topic": "Nachbearbeitung",
+    "coach": "Diana",
+    "title": "Betriebsleitung · 15 Jahre Erfahrung",
+    "message": "Notizen sollten so klar sein, dass jemand anders den Fall sofort übernehmen kann.",
+    "tip": "Halte Anlass, Maßnahmen und den nächsten Schritt mit Termin fest."
+  },
+  {
+    "topic": "Schweigen am Telefon",
+    "coach": "Marcus",
+    "title": "Teamleitung · 8 Jahre Erfahrung",
+    "message": "Stille kann auf ein technisches Problem oder eine Notsituation hinweisen. Bleib aufmerksam.",
+    "tip": "Sprich ruhig, biete eine Antwort per Tastendruck an und befolge das Sicherheitsprotokoll."
+  }
+]

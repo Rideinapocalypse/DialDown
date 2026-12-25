@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "caller": "Margaret, 68",
+    "anger": "nuclear",
+    "scenario": "Margaret has been on hold for 47 minutes. She is convinced her internet was stolen by her neighbour Terry, wants to speak to 'the person in charge of the whole company', and has already called three times this week. She refers to her router as 'the blinking box of lies'.",
+    "challenge": "De-escalate, take ownership, and resolve — without mentioning the 47 minute wait time first."
+  },
+  {
+    "id": 2,
+    "caller": "Dave, 34",
+    "anger": "irate",
+    "scenario": "Dave ordered a birthday cake delivery for his daughter's party happening in 2 hours. The order shows 'delivered' but nothing arrived. He is recording the call. His daughter is crying in the background.",
+    "challenge": "Handle the emotional urgency AND the logistics simultaneously. What do you say in the first 15 seconds?"
+  },
+  {
+    "id": 3,
+    "caller": "Priya, 29",
+    "anger": "upset",
+    "scenario": "Priya was charged three times for the same subscription. She escalated to a supervisor last week who promised a refund 'within 24 hours'. It has been 8 days. She has the supervisor's name and employee number.",
+    "challenge": "Own the previous agent's promise. How do you rebuild trust without throwing a colleague under the bus?"
+  },
+  {
+    "id": 4,
+    "caller": "Gerald, 77",
+    "anger": "awkward",
+    "scenario": "Gerald wants to cancel his service but every time you start the cancellation process, he starts telling you about his late wife who 'loved this service'. He has been on the call for 22 minutes. Your AHT target is 6 minutes.",
+    "challenge": "Show genuine human empathy while still completing the transaction. How do you balance both?"
+  },
+  {
+    "id": 5,
+    "caller": "Zara, 22",
+    "anger": "irate",
+    "scenario": "Zara is a nursing student who says your system has been logging her out mid-exam for three days. She has an exam tomorrow and is threatening to post on social media with her 40,000 followers. Your tech team has no known outage.",
+    "challenge": "No confirmed bug, high social risk, real deadline. What is your move?"
+  },
+  {
+    "id": 6,
+    "caller": "Ron, 52",
+    "anger": "upset",
+    "scenario": "Ron received a bill for £340 for a service he cancelled 6 months ago. He has the cancellation confirmation email. Your system shows his account as active with no cancellation on record.",
+    "challenge": "The customer is right and the system is wrong. How do you handle the gap between what he has and what you see?"
+  },
+  {
+    "id": 7,
+    "caller": "Linda, 45",
+    "anger": "nuclear",
+    "scenario": "Linda works in HR and accidentally sent confidential employee salary data to the wrong email address using your platform. She is panicking, her boss does not know yet, and she needs the email recalled immediately. You have no email recall feature.",
+    "challenge": "She needs a solution you cannot provide. What CAN you offer, and how do you say it without triggering further panic?"
+  },
+  {
+    "id": 8,
+    "caller": "Hassan, 38",
+    "anger": "upset",
+    "scenario": "Hassan is a small business owner. His payment system has been down since 9am. It is now 2pm. He estimates he has lost £1,200 in sales. He is calm but every sentence ends with 'and I need this fixed NOW'.",
+    "challenge": "He is not shouting but the pressure is real. How do you convey urgency without overpromising a resolution time?"
+  },
+  {
+    "id": 9,
+    "caller": "Diane, 61",
+    "anger": "awkward",
+    "scenario": "Diane thinks she is talking to her bank. You work for a broadband provider. She has given you her sort code, account number, and PIN in the first 90 seconds. She still does not believe she has the wrong number.",
+    "challenge": "Safeguarding and empathy simultaneously. How do you handle this without alarming her or wasting her time?"
+  },
+  {
+    "id": 10,
+    "caller": "Tyler, 19",
+    "anger": "irate",
+    "scenario": "Tyler is furious that his gaming account was banned. He insists he did nothing wrong. Your screen shows three confirmed cheating violations and two prior warnings. He says 'I know people at this company'.",
+    "challenge": "The policy is clear and the evidence is clear. He will not accept it. Where is the line between empathy and enabling?"
+  },
+  {
+    "id": 11,
+    "caller": "Carol, 55",
+    "anger": "upset",
+    "scenario": "Carol is calling about a bereavement discount she read about on your website. That page was removed 6 months ago. The offer no longer exists. Her husband passed away last week and she is organising everything alone.",
+    "challenge": "The expectation was set by outdated content. She is grieving. How do you handle the 'no' with the right humanity?"
+  },
+  {
+    "id": 12,
+    "caller": "Ahmed, 41",
+    "anger": "nuclear",
+    "scenario": "Ahmed is on his SEVENTH call about the same unresolved issue. Each agent has given him different information. He has kept notes with dates, agent names, and reference numbers. He reads them out slowly. Every. Single. One.",
+    "challenge": "You are the one who finally has to make this right. How do you open this call differently from the six before you?"
+  },
+  {
+    "id": 13,
+    "caller": "Steph, 33",
+    "anger": "irate",
+    "scenario": "Steph's package was delivered to the wrong address. The photo proof shows it outside a door — but not her door. The courier says 'delivered successfully'. You have no way to verify the photo address. She has a toddler at home and was waiting in all day.",
+    "challenge": "Two conflicting truths: the system says delivered, she says it was not. How do you hold both without dismissing either?"
+  },
+  {
+    "id": 14,
+    "caller": "Brian, 48",
+    "anger": "upset",
+    "scenario": "Brian upgraded his plan last month after being told it would lower his monthly bill. His bill is now £18 higher. He upgraded based on what the agent told him, but the recording shows the agent said 'could be' lower.",
+    "challenge": "The agent was technically not wrong. The customer was reasonably misled. How do you approach this ethically?"
+  },
+  {
+    "id": 15,
+    "caller": "Nkechi, 27",
+    "anger": "awkward",
+    "scenario": "Nkechi needs you to adjust her account details but she is calling from a loud bar and keeps mishearing you. She has failed identity verification three times because of the noise. She needs this done tonight before a flight tomorrow.",
+    "challenge": "Verification is policy. She is not trying to be difficult. The clock is ticking. What options do you actually have?"
+  },
+  {
+    "id": 16,
+    "caller": "Paul, 63",
+    "anger": "upset",
+    "scenario": "Paul is a retired engineer. He has written a seven-page letter of complaint which he now wants to read to you. In full. You have an AHT target and a queue of 34 waiting. He says 'I will not be rushed'.",
+    "challenge": "He has the right to be heard. You have a queue. Where does real respect for the customer actually start?"
+  },
+  {
+    "id": 17,
+    "caller": "Fatima, 36",
+    "anger": "nuclear",
+    "scenario": "Fatima received a text message saying her account was accessed from a new device in another country. She did not do this. She is travelling internationally herself. She cannot remember her security questions. Her English is her third language.",
+    "challenge": "Possible fraud, verification barrier, language complexity, high stress. What is your first priority?"
+  },
+  {
+    "id": 18,
+    "caller": "Simon, 29",
+    "anger": "irate",
+    "scenario": "Simon works in marketing. He accidentally deleted his company's entire account — 3 years of campaign data. He thought he was deleting a test account. He is trying to stay calm but his voice is cracking.",
+    "challenge": "There is no undo button. How do you deliver that news, and what does 'I am sorry' actually look like in this moment?"
+  },
+  {
+    "id": 19,
+    "caller": "Jean, 72",
+    "anger": "awkward",
+    "scenario": "Jean wants to add her granddaughter to her account as an authorised user. Her granddaughter is on the line too. The granddaughter keeps interrupting and answering questions meant for Jean. Jean seems confused about what she is authorising.",
+    "challenge": "Capacity, consent, and a third party who means well but is overstepping. How do you navigate this carefully?"
+  },
+  {
+    "id": 20,
+    "caller": "Marcus, 44",
+    "anger": "upset",
+    "scenario": "Marcus is a doctor. His remote consultation platform has been down for 2 hours. He has a waiting list of patients. He is professionally calm but says 'I need you to understand what is at stake here' in a tone that means it.",
+    "challenge": "The stakes are real and the urgency is legitimate. How do you match his professionalism without false promises?"
+  },
+  {
+    "id": 21,
+    "caller": "Wendy, 51",
+    "anger": "nuclear",
+    "scenario": "Wendy was mis-sold a contract she did not understand. She is 51, not technically confident, and feels embarrassed that she signed something without reading it fully. She is now angry — but half of the anger is at herself.",
+    "challenge": "The real emotion underneath is shame, not rage. How do you reach the person behind the anger?"
+  },
+  {
+    "id": 22,
+    "caller": "Jake, 24",
+    "anger": "irate",
+    "scenario": "Jake is in the middle of a job interview on his laptop when his internet cuts out. He calls from his phone, furious, and wants the problem fixed in the next 4 minutes or 'this is on you'. You are estimating 45-60 minutes to resolve.",
+    "challenge": "The timeline is incompatible with the reality. How do you hold the tension between his need and your truth?"
+  },
+  {
+    "id": 23,
+    "caller": "Dorothy, 80",
+    "anger": "upset",
+    "scenario": "Dorothy has been with your company for 23 years. She has just been told her plan is being discontinued and she must upgrade or leave. No one warned her. She says 'I have never once been late with a payment. Not once in 23 years.'",
+    "challenge": "Loyalty that was not honoured. How do you represent a company decision you may personally disagree with?"
+  },
+  {
+    "id": 24,
+    "caller": "Carlos, 35",
+    "anger": "awkward",
+    "scenario": "Carlos called to report a fraud charge on his account. Midway through the call he becomes very quiet. When you ask if he is okay, he says 'not really'. The fraud charge was from a gambling site. His tone shifts completely.",
+    "challenge": "The call has changed. This is no longer about the charge. What do you do with what he just told you?"
+  },
+  {
+    "id": 25,
+    "caller": "Sandra, 42",
+    "anger": "irate",
+    "scenario": "Sandra ordered a wheelchair-accessible hotel room for her mother's birthday trip. The room allocated was not accessible. The trip is tomorrow. She says 'I do not want compensation. I want you to understand what you have done.'",
+    "challenge": "She is right. She is not asking for money. What does accountability without deflection actually look like?"
+  },
+  {
+    "id": 26,
+    "caller": "Mike, 37",
+    "anger": "upset",
+    "scenario": "Mike is calling for the fourth time today. Each time he calls, the agent tells him a different thing. He now asks you to stay on the line while he speaks with his solicitor. He puts you on hold.",
+    "challenge": "You are now on hold. Your queue is building. What do you do — and what does it say about how you value him?"
+  },
+  {
+    "id": 27,
+    "caller": "Yuki, 31",
+    "anger": "awkward",
+    "scenario": "Yuki is calling because she received someone else's medical test results in her patient portal. She is not upset — she is a nurse and is worried about the other patient. She wants you to alert them urgently. You work for the IT provider, not the hospital.",
+    "challenge": "Safeguarding concern, wrong department, genuinely urgent. How do you act as a human being while respecting your role?"
+  },
+  {
+    "id": 28,
+    "caller": "Trevor, 58",
+    "anger": "nuclear",
+    "scenario": "Trevor's business broadband has been unstable for six weeks. He has logs. He has screenshots. He has called eleven times. He says 'I am not calling to complain. I am calling to tell you I have already instructed my solicitor and I need your legal department's contact details.'",
+    "challenge": "He has moved past complaining. This is now formal. How do you respond — and what is the company's best interest here?"
+  },
+  {
+    "id": 29,
+    "caller": "Amara, 25",
+    "anger": "irate",
+    "scenario": "Amara is a single mum. Her boiler installation has been rescheduled three times. It is January. She has a 2-year-old and no heating. The fourth appointment is showing as 'pending confirmation' on your screen.",
+    "challenge": "The system is failing a vulnerable customer in real time. What do you do right now, on this call, with what you have?"
+  },
+  {
+    "id": 30,
+    "caller": "Gordon, 67",
+    "anger": "awkward",
+    "scenario": "Gordon calls to cancel his service. You offer a 50 percent discount to retain him. He says yes. You process it. Then he says his wife told him to cancel because she already switched providers and he 'was not supposed to call'. He asks you to undo what you just did.",
+    "challenge": "The retention is now a mistake and the cancellation is the right outcome. How do you unwind this gracefully?"
+  }
+]

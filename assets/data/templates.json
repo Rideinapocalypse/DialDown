@@ -1,0 +1,117 @@
+[
+  {
+    "id": 1,
+    "name": "Sincere Billing Apology",
+    "cat": "apology",
+    "channels": {
+      "email": true,
+      "phone": true,
+      "chat": true
+    },
+    "tags": [
+      "billing",
+      "refund"
+    ],
+    "body": "Dear [Customer Name],\n\nI sincerely apologize for the billing error. I can confirm [Issue] and have taken steps to resolve this: [Resolution Steps].\n\nYou should see the correction within 3-5 business days.\n\nWarm regards,\n[Agent Name]"
+  },
+  {
+    "id": 2,
+    "name": "Request for Additional Information",
+    "cat": "info",
+    "channels": {
+      "email": true,
+      "phone": false,
+      "chat": true
+    },
+    "tags": [
+      "info",
+      "verification"
+    ],
+    "body": "Dear [Customer Name],\n\nThank you for contacting us regarding [Issue]. To assist you, I kindly need:\n\n1. [Information Needed 1]\n2. [Information Needed 2]\n\nBest regards,\n[Agent Name]"
+  },
+  {
+    "id": 3,
+    "name": "Escalation Handover",
+    "cat": "escalation",
+    "channels": {
+      "email": true,
+      "phone": false,
+      "chat": false
+    },
+    "tags": [
+      "escalation"
+    ],
+    "body": "Dear [Customer Name],\n\nI am escalating your case to our specialist team for [Issue]. Your reference number is [Reference Number]. A specialist will contact you within [Timeframe].\n\nKind regards,\n[Agent Name]"
+  },
+  {
+    "id": 4,
+    "name": "Follow-up Check-in",
+    "cat": "followup",
+    "channels": {
+      "email": true,
+      "phone": true,
+      "chat": false
+    },
+    "tags": [
+      "follow-up"
+    ],
+    "body": "Dear [Customer Name],\n\nFollowing up on your case regarding [Issue] resolved on [Date]. I wanted to ensure everything is working as expected.\n\nKind regards,\n[Agent Name]"
+  },
+  {
+    "id": 5,
+    "name": "Professional Call Closing",
+    "cat": "closing",
+    "channels": {
+      "email": false,
+      "phone": true,
+      "chat": true
+    },
+    "tags": [
+      "closing"
+    ],
+    "body": "Before I let you go [Customer Name], let me recap: [Summary of actions]\n\nIs there anything else I can help you with?\n\nThank you for contacting us. Have a wonderful day."
+  },
+  {
+    "id": 6,
+    "name": "Hold Acknowledgment",
+    "cat": "hold",
+    "channels": {
+      "email": false,
+      "phone": true,
+      "chat": false
+    },
+    "tags": [
+      "hold"
+    ],
+    "body": "[Customer Name], I am placing you on a brief hold - no longer than [Hold Time].\n\nThank you for your patience. Here is what I found: [Finding/Update]."
+  },
+  {
+    "id": 7,
+    "name": "Service Outage Apology",
+    "cat": "apology",
+    "channels": {
+      "email": true,
+      "phone": true,
+      "chat": true
+    },
+    "tags": [
+      "outage",
+      "service"
+    ],
+    "body": "Dear [Customer Name],\n\nI sincerely apologize for the service disruption on [Date]. The issue was: [Brief Explanation]. As a gesture of goodwill, we offer you [Compensation].\n\nSincerely,\n[Agent Name]"
+  },
+  {
+    "id": 8,
+    "name": "Chat Warm Transfer",
+    "cat": "hold",
+    "channels": {
+      "email": false,
+      "phone": false,
+      "chat": true
+    },
+    "tags": [
+      "transfer"
+    ],
+    "body": "Hi [Customer Name]! Transferring you to [Colleague Name] from [Department] for [Issue]. I have shared all details so you will not need to repeat yourself."
+  }
+]

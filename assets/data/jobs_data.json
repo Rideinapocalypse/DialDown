@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "title": "Customer Support Specialist",
+    "company_name": "Zapier",
+    "company_logo": "https://logo.clearbit.com/zapier.com",
+    "job_type": "full_time",
+    "candidate_required_location": "Worldwide",
+    "salary": "$50,000-$65,000",
+    "publication_date": "2026-03-20",
+    "url": "https://remotive.com/remote-jobs/customer-support",
+    "description": "Help customers succeed with automation tools. Troubleshoot integrations and guide users through complex workflows."
+  },
+  {
+    "id": 2,
+    "title": "Customer Success Manager",
+    "company_name": "HubSpot",
+    "company_logo": "https://logo.clearbit.com/hubspot.com",
+    "job_type": "full_time",
+    "candidate_required_location": "USA, Europe",
+    "salary": "$60,000-$80,000",
+    "publication_date": "2026-03-18",
+    "url": "https://remotive.com/remote-jobs/customer-support",
+    "description": "Own a portfolio of mid-market accounts, drive adoption and retention, serve as a trusted advisor."
+  },
+  {
+    "id": 3,
+    "title": "Remote Call Center Agent Inbound",
+    "company_name": "TTEC",
+    "company_logo": "https://logo.clearbit.com/ttec.com",
+    "job_type": "full_time",
+    "candidate_required_location": "USA",
+    "salary": "$16-$20/hr",
+    "publication_date": "2026-03-15",
+    "url": "https://remotive.com/remote-jobs/customer-support",
+    "description": "Handle inbound customer inquiries for a Fortune 500 client. Paid training provided."
+  },
+  {
+    "id": 4,
+    "title": "Technical Support Engineer",
+    "company_name": "Twilio",
+    "company_logo": "https://logo.clearbit.com/twilio.com",
+    "job_type": "full_time",
+    "candidate_required_location": "Worldwide",
+    "salary": "$55,000-$70,000",
+    "publication_date": "2026-03-14",
+    "url": "https://remotive.com/remote-jobs/customer-support",
+    "description": "Provide technical support for communications APIs. Debug integrations and escalate complex issues."
+  },
+  {
+    "id": 5,
+    "title": "Contact Center Team Lead",
+    "company_name": "Teleperformance",
+    "company_logo": "https://logo.clearbit.com/teleperformance.com",
+    "job_type": "full_time",
+    "candidate_required_location": "Europe",
+    "salary": "35,000-42,000 EUR",
+    "publication_date": "2026-03-12",
+    "url": "https://remotive.com/remote-jobs/customer-support",
+    "description": "Lead a team of 15 remote agents. Drive KPI performance and coach on quality."
+  },
+  {
+    "id": 6,
+    "title": "QA Analyst Contact Center",
+    "company_name": "Concentrix",
+    "company_logo": "https://logo.clearbit.com/concentrix.com",
+    "job_type": "full_time",
+    "candidate_required_location": "USA, Canada",
+    "salary": "$45,000-$55,000",
+    "publication_date": "2026-03-10",
+    "url": "https://remotive.com/remote-jobs/customer-support",
+    "description": "Evaluate agent performance across voice, chat and email channels."
+  },
+  {
+    "id": 7,
+    "title": "WFM Analyst Workforce Management",
+    "company_name": "Alorica",
+    "company_logo": "https://logo.clearbit.com/alorica.com",
+    "job_type": "full_time",
+    "candidate_required_location": "USA",
+    "salary": "$50,000-$60,000",
+    "publication_date": "2026-03-08",
+    "url": "https://remotive.com/remote-jobs/customer-support",
+    "description": "Forecast volumes, build schedules, manage real-time adherence."
+  },
+  {
+    "id": 8,
+    "title": "Bilingual Customer Support EN/ES",
+    "company_name": "Shopify",
+    "company_logo": "https://logo.clearbit.com/shopify.com",
+    "job_type": "full_time",
+    "candidate_required_location": "Americas",
+    "salary": "$45,000-$58,000",
+    "publication_date": "2026-03-06",
+    "url": "https://remotive.com/remote-jobs/customer-support",
+    "description": "Support English and Spanish-speaking merchants via chat and email."
+  },
+  {
+    "id": 9,
+    "title": "Remote Chat Support Agent",
+    "company_name": "Automattic",
+    "company_logo": "https://logo.clearbit.com/automattic.com",
+    "job_type": "full_time",
+    "candidate_required_location": "Worldwide",
+    "salary": "$40,000-$50,000",
+    "publication_date": "2026-03-02",
+    "url": "https://remotive.com/remote-jobs/customer-support",
+    "description": "Provide outstanding support to WordPress.com users via live chat."
+  },
+  {
+    "id": 10,
+    "title": "Customer Operations Manager",
+    "company_name": "Stripe",
+    "company_logo": "https://logo.clearbit.com/stripe.com",
+    "job_type": "full_time",
+    "candidate_required_location": "USA, UK",
+    "salary": "$80,000-$110,000",
+    "publication_date": "2026-02-28",
+    "url": "https://remotive.com/remote-jobs/customer-support",
+    "description": "Lead strategic initiatives to improve customer operations at scale."
+  }
+]

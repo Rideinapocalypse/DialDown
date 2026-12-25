@@ -1,0 +1,142 @@
+[
+  {
+    "caller": "Margaret, 68",
+    "anger": "low",
+    "issue": "I have been with you 20 years and my bill went up $5.",
+    "q": "Best first response?",
+    "opts": [
+      "Apologize and offer a credit immediately",
+      "Acknowledge loyalty, empathize, then investigate",
+      "Tell her about promotions",
+      "Transfer to billing"
+    ],
+    "correct": 1,
+    "fb": "Acknowledge first. Validate her loyalty before jumping to solutions."
+  },
+  {
+    "caller": "Dave, 34",
+    "anger": "high",
+    "issue": "This is the THIRD time I am calling! I want to cancel NOW.",
+    "q": "What do you do first?",
+    "opts": [
+      "Match urgency and promise escalation",
+      "Let him vent fully without interrupting, then empathize",
+      "Transfer to retention",
+      "Explain your cancellation policy"
+    ],
+    "correct": 1,
+    "fb": "Let irate customers exhaust themselves. Interrupting escalates. Silence de-escalates."
+  },
+  {
+    "caller": "Priya, 29",
+    "anger": "low",
+    "issue": "I just want to check if my payment went through last Tuesday.",
+    "q": "Fastest way to handle this?",
+    "opts": [
+      "Ask for full account details",
+      "Pull up account, verify ID, confirm payment",
+      "Upsell after confirming",
+      "Suggest she check online"
+    ],
+    "correct": 1,
+    "fb": "Quick verifications should be quick. Pull, confirm, close."
+  },
+  {
+    "caller": "Ron, 52",
+    "anger": "med",
+    "issue": "Your website says one price but my invoice says another.",
+    "q": "Your response?",
+    "opts": [
+      "Give the lower price immediately",
+      "Acknowledge discrepancy, review both, explain clearly",
+      "Blame the website team",
+      "Escalate immediately"
+    ],
+    "correct": 1,
+    "fb": "Never promise a price before investigating. Acknowledge, review, explain."
+  },
+  {
+    "caller": "Unknown",
+    "anger": "low",
+    "issue": "Complete silence. You have said Hello twice already.",
+    "q": "What do you do?",
+    "opts": [
+      "Hang up",
+      "Stay on: If you can hear me, press any key",
+      "Ask Is anyone there repeatedly",
+      "Transfer immediately"
+    ],
+    "correct": 1,
+    "fb": "Silent calls may be crises. Stay on, announce calmly."
+  },
+  {
+    "caller": "Sandra, 41",
+    "anger": "med",
+    "issue": "I want to speak to a manager RIGHT NOW.",
+    "q": "Best approach?",
+    "opts": [
+      "Put on hold and find a manager",
+      "Tell her managers are unavailable",
+      "Say: I am the senior specialist handling escalations, let me see what I can do.",
+      "Warn her managers will say the same"
+    ],
+    "correct": 2,
+    "fb": "Reframing your role as senior specialist changes the dynamic immediately."
+  },
+  {
+    "caller": "Tom, 25",
+    "anger": "low",
+    "issue": "Can I upgrade without losing my promotional rate?",
+    "q": "You do not know the answer. You say...",
+    "opts": [
+      "Let me guess.",
+      "No, that is not possible.",
+      "Great question — let me check your account and our offers.",
+      "Put on hold without warning"
+    ],
+    "correct": 2,
+    "fb": "Never guess on plan details. Customers respect honesty plus effort."
+  },
+  {
+    "caller": "Helen, 77",
+    "anger": "low",
+    "issue": "Dear, I have been trying to use this app and I cannot make it work.",
+    "q": "How do you approach this?",
+    "opts": [
+      "Tell her to ask her grandson",
+      "Walk through it step by step in simple language",
+      "Send an email",
+      "Escalate to tech support"
+    ],
+    "correct": 1,
+    "fb": "Patience and plain language. Helen is satisfaction matters too."
+  },
+  {
+    "caller": "Alex, 38",
+    "anger": "high",
+    "issue": "I have been on hold for 47 MINUTES. This is UNACCEPTABLE.",
+    "q": "First thing you say?",
+    "opts": [
+      "Defend hold time by explaining volumes",
+      "Apologize sincerely, own it, ask what you can do",
+      "Say hold time is beyond your control",
+      "Offer a discount immediately"
+    ],
+    "correct": 1,
+    "fb": "Own it. Do not defend it."
+  },
+  {
+    "caller": "Carlos, 44",
+    "anger": "med",
+    "issue": "My service has been down 3 days. I want compensation.",
+    "q": "How do you handle this?",
+    "opts": [
+      "Deny it",
+      "Promise maximum compensation",
+      "Acknowledge impact, investigate, explain policy, then act",
+      "Tell him to submit a written complaint"
+    ],
+    "correct": 2,
+    "fb": "Acknowledge impact, investigate facts, apply policy. Never promise what you cannot deliver."
+  }
+]

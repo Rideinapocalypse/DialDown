@@ -1,0 +1,671 @@
+[
+  {
+    "id": 1,
+    "role": "agent-inbound",
+    "author": "queenOfHolds",
+    "tags": [
+      "AHTsurvivor"
+    ],
+    "image": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=800&q=80",
+    "title": "My proven trick to de-escalate an irate customer in under 60 seconds",
+    "body": "After 6 years of inbound I figured out one thing: let them finish. Fully. Do not interrupt. Most people just want to feel heard. Mirror their words back and they instantly calm down. Works 80 percent of the time.",
+    "csat": 287,
+    "dsat": 14,
+    "time": "2h ago",
+    "comments": [
+      {
+        "author": "burnoutTL",
+        "color": "#a78bfa",
+        "text": "Gold. I share this with every new agent."
+      },
+      {
+        "author": "gradeAGrammar",
+        "color": "#fbbf24",
+        "text": "Mirroring is backed by neuroscience."
+      },
+      {
+        "author": "FCRfanatic",
+        "color": "#ff5f1f",
+        "text": "Resolved properly once means no callback."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "role": "qa",
+    "author": "gradeAGrammar",
+    "tags": [
+      "QAfeedback"
+    ],
+    "title": "Stop writing I understand your frustration — here is what scores better",
+    "body": "That phrase reads as scripted. Try: That sounds genuinely stressful, let me look into this right now. Specificity beats sympathy cliches every single time.",
+    "csat": 251,
+    "dsat": 8,
+    "time": "4h ago",
+    "comments": [
+      {
+        "author": "roleplayRuler",
+        "color": "#ff8c55",
+        "text": "Banned this phrase on my floor. CSAT went up 0.3 points."
+      },
+      {
+        "author": "quietSupervisor",
+        "color": "#3ddc84",
+        "text": "Customers want to feel like YOU specifically care, not a bot."
+      },
+      {
+        "author": "calibrationQueen",
+        "color": "#fbbf24",
+        "text": "I mark this phrase in QA now. Coaching moment every time."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "role": "wfm",
+    "author": "scheduleGod",
+    "tags": [
+      "WFMwoes"
+    ],
+    "image": "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=800&q=80",
+    "title": "How I built a shrinkage buffer that my TLs actually believe in",
+    "body": "3 months tracking unplanned aux vs planned. Built an Excel model that shows the gap visually. Once leadership could SEE the data it went from overstaffing concerns to monthly requests.",
+    "csat": 178,
+    "dsat": 6,
+    "time": "5h ago",
+    "comments": [
+      {
+        "author": "wfmWhisperer",
+        "color": "#a78bfa",
+        "text": "Visual data moves people, numbers alone do not."
+      },
+      {
+        "author": "shrinkageSlayer",
+        "color": "#34d399",
+        "text": "Added a rolling 13-week average. Changed the conversation."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "role": "team-lead",
+    "author": "burnoutTL",
+    "tags": [
+      "AHTsurvivor",
+      "QAfeedback"
+    ],
+    "title": "Agent with great CSAT but AHT through the roof — what do you do?",
+    "body": "She gets 4.8 CSAT but her AHT is 2x the team average. Customers love her. Numbers hate her. Management is pressuring me. Anyone dealt with this?",
+    "csat": 142,
+    "dsat": 5,
+    "time": "6h ago",
+    "comments": [
+      {
+        "author": "quietSupervisor",
+        "color": "#3ddc84",
+        "text": "Coach her on wrap-up speed, not on caring less."
+      },
+      {
+        "author": "queenOfHolds",
+        "color": "#4f9eff",
+        "text": "Got management to look at FCR alongside AHT. She had the lowest repeat call rate."
+      },
+      {
+        "author": "FCRfanatic",
+        "color": "#ff5f1f",
+        "text": "First call resolution beats AHT. Always."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "role": "trainer",
+    "author": "slidedecksurvivor",
+    "tags": [
+      "ScriptKiller"
+    ],
+    "image": "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=800&q=80",
+    "title": "5 onboarding modules I ditched and what I replaced them with",
+    "body": "3-day product dump is dead on arrival. Agents retain maybe 20 percent. Switched to scenario-based learning day 1 and live call listening day 2. Time to proficiency dropped by 11 days.",
+    "csat": 229,
+    "dsat": 11,
+    "time": "8h ago",
+    "comments": [
+      {
+        "author": "burnoutTL",
+        "color": "#a78bfa",
+        "text": "Night and day difference when agents hear real calls on day 2."
+      },
+      {
+        "author": "coachingCarla",
+        "color": "#34d399",
+        "text": "Paired with weekly reflection journals. Retention went up."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "role": "escalation",
+    "author": "lastResort99",
+    "tags": [
+      "ScriptKiller"
+    ],
+    "title": "The exact words I use when a customer demands a manager and there is no manager",
+    "body": "I say: I am the specialist team your call was escalated to. Let me see what I can resolve for you today. Reframes it completely. 70 percent do not push further.",
+    "csat": 318,
+    "dsat": 9,
+    "time": "10h ago",
+    "comments": [
+      {
+        "author": "queenOfHolds",
+        "color": "#4f9eff",
+        "text": "The reframe is everything."
+      },
+      {
+        "author": "escalationEvelyn",
+        "color": "#f472b6",
+        "text": "I add: I handle the most complex cases on our team."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "role": "agent-outbound",
+    "author": "dialerDreams",
+    "tags": [
+      "ScriptKiller"
+    ],
+    "title": "Outbound warm-up script that gets past gatekeepers without lying",
+    "body": "Do not trick them. I say: Hi, calling for first name only — is this a good time? Short, personal, professional. Gets through about 60 percent of gatekeepers.",
+    "csat": 162,
+    "dsat": 18,
+    "time": "12h ago",
+    "comments": [
+      {
+        "author": "bilingualBoss",
+        "color": "#5dd6d6",
+        "text": "Works even better in Spanish."
+      },
+      {
+        "author": "retentionRex",
+        "color": "#4f9eff",
+        "text": "First name only implies a personal connection already exists."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "role": "it-support",
+    "author": "ctrl_alt_despair",
+    "tags": [
+      "SilentCalls"
+    ],
+    "image": "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=800&q=80",
+    "title": "CC-specific IT issues nobody documents — running thread",
+    "body": "I solve the same 12 undocumented issues every month. Softphone audio cutting out on Windows 11 after sleep mode. Fix: disable USB selective suspend in power settings.",
+    "csat": 274,
+    "dsat": 4,
+    "time": "1d ago",
+    "comments": [
+      {
+        "author": "rosterNinja",
+        "color": "#3ddc84",
+        "text": "Dialer freezing on Chrome: clear cache AND disable hardware acceleration."
+      },
+      {
+        "author": "wfmWhisperer",
+        "color": "#a78bfa",
+        "text": "Headset echo on Teams: set mic to Communications Device not Default."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "role": "agent-inbound",
+    "author": "holdQueen",
+    "tags": [
+      "HoldMusicPTSD"
+    ],
+    "image": "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&q=80",
+    "title": "I now hear our hold music in my dreams. This is not a metaphor.",
+    "body": "Three years of Vivaldi on a 45-second loop. I hum it at the supermarket. My therapist says conditioned response. My supervisor says improve hold usage rate. Both are correct.",
+    "csat": 389,
+    "dsat": 7,
+    "time": "1d ago",
+    "comments": [
+      {
+        "author": "auxCodePoet",
+        "color": "#4f9eff",
+        "text": "Started humming ours in the shower. My partner was worried."
+      },
+      {
+        "author": "newAgentNadia",
+        "color": "#fb923c",
+        "text": "3 weeks in and already humming it. Is this normal?"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "role": "wfm",
+    "author": "rosterNinja",
+    "tags": [
+      "WFMwoes"
+    ],
+    "title": "Why agents hate WFM and what we can actually do about it",
+    "body": "WFM looks like a faceless machine that denies leave. I started monthly WFM explains itself sessions on the floor. Unplanned absences dropped 18 percent in 6 months.",
+    "csat": 208,
+    "dsat": 22,
+    "time": "1d ago",
+    "comments": [
+      {
+        "author": "shrinkageSlayer",
+        "color": "#34d399",
+        "text": "When agents understand WHY their break is at 10:15, they accept it."
+      },
+      {
+        "author": "burnoutTL",
+        "color": "#a78bfa",
+        "text": "Brilliant concept. Borrowing immediately."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "role": "qa",
+    "author": "calibrationQueen",
+    "tags": [
+      "QAfeedback"
+    ],
+    "image": "https://images.unsplash.com/photo-1606857521015-7f9fcf423740?w=800&q=80",
+    "title": "Calibration sessions are broken — here is a 3-step fix",
+    "body": "If your calibration sessions end with everyone still disagreeing, you do not have a process, you have a meeting. Here is the framework that closes scoring gaps within 4 weeks.",
+    "csat": 177,
+    "dsat": 9,
+    "time": "2d ago",
+    "comments": [
+      {
+        "author": "gradeAGrammar",
+        "color": "#fbbf24",
+        "text": "The pre-calibration blind score step is key."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "role": "agent-inbound",
+    "author": "auxCodePoet",
+    "tags": [
+      "SilentCalls"
+    ],
+    "title": "The art of the completely silent call — a field guide",
+    "body": "Silent calls are not always dead air. Sometimes it is someone in crisis. Protocol: announce yourself twice, stay on, say if you can hear me press any key. I have had 3 welfare checks begin this way.",
+    "csat": 544,
+    "dsat": 3,
+    "time": "2d ago",
+    "comments": [
+      {
+        "author": "queenOfHolds",
+        "color": "#4f9eff",
+        "text": "This should be in every new hire induction."
+      },
+      {
+        "author": "silentCallSam",
+        "color": "#4f9eff",
+        "text": "3 times I have been on the other end of this. You never know who needs you to just stay."
+      },
+      {
+        "author": "newAgentNadia",
+        "color": "#fb923c",
+        "text": "Nobody told me about this in training. Most important post I have read here."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "role": "supervisor",
+    "author": "quietSupervisor",
+    "tags": [
+      "AHTsurvivor"
+    ],
+    "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=800&q=80",
+    "title": "Stopped pushing AHT for 30 days. Here is the data.",
+    "body": "Removed AHT from daily coaching for one full month. Focused on resolution quality and CSAT. Result: AHT dropped 4 percent. When agents are not rushing, they actually resolve things.",
+    "csat": 421,
+    "dsat": 31,
+    "time": "2d ago",
+    "comments": [
+      {
+        "author": "burnoutTL",
+        "color": "#a78bfa",
+        "text": "Every ops manager needs to read this."
+      },
+      {
+        "author": "FCRfanatic",
+        "color": "#ff5f1f",
+        "text": "Solve it once. AHT takes care of itself."
+      },
+      {
+        "author": "KPIKing",
+        "color": "#3ddc84",
+        "text": "Sharing with my ops director Monday."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "role": "trainer",
+    "author": "roleplayRuler",
+    "tags": [
+      "ScriptKiller"
+    ],
+    "title": "Replaced our entire script with 7 principles. 6 months later.",
+    "body": "Scripts are training wheels. My 7 principles: Empathy, Ownership, Clarity, Urgency, Resolution, Recap, Close. Agents internalize this in days. CSAT improved across the board.",
+    "csat": 298,
+    "dsat": 19,
+    "time": "3d ago",
+    "comments": [
+      {
+        "author": "coachingCarla",
+        "color": "#34d399",
+        "text": "Laminated these 7 on an index card for every new agent."
+      },
+      {
+        "author": "slidedecksurvivor",
+        "color": "#34d399",
+        "text": "The principles approach changed my entire training philosophy."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "role": "agent-inbound",
+    "author": "holdMusicHero",
+    "tags": [
+      "HoldMusicPTSD"
+    ],
+    "image": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800&q=80",
+    "title": "Customer asked me to put on the music again. I nearly cried.",
+    "body": "An older gentleman said the hold music reminded him of his late wife favourite composer. He asked to be put back on hold for a moment. I stayed at my desk just letting him listen.",
+    "csat": 871,
+    "dsat": 2,
+    "time": "3d ago",
+    "comments": [
+      {
+        "author": "queenOfHolds",
+        "color": "#4f9eff",
+        "text": "I am not crying. You are crying. We are both crying."
+      },
+      {
+        "author": "auxCodePoet",
+        "color": "#a78bfa",
+        "text": "This is the most human post this platform will ever have."
+      },
+      {
+        "author": "burnoutTL",
+        "color": "#3ddc84",
+        "text": "Sharing with my team Monday."
+      },
+      {
+        "author": "silentCallSam",
+        "color": "#4f9eff",
+        "text": "This job. It breaks you and then it reminds you why it matters."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "role": "ops-manager",
+    "author": "FCRfanatic",
+    "tags": [
+      "AHTsurvivor"
+    ],
+    "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&q=80",
+    "title": "FCR is the only metric that correlates with both CSAT and cost reduction",
+    "body": "I have run the numbers on 4 different CC environments over 8 years. Improve FCR by 1 point, CSAT goes up, repeat contacts go down, cost per resolution drops. AHT is a symptom. FCR is the cause.",
+    "csat": 312,
+    "dsat": 24,
+    "time": "3d ago",
+    "comments": [
+      {
+        "author": "quietSupervisor",
+        "color": "#3ddc84",
+        "text": "The CFO finally listened when I showed cost per resolution data."
+      },
+      {
+        "author": "KPIKing",
+        "color": "#3ddc84",
+        "text": "This is the argument I have been trying to make for 2 years."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "role": "agent-inbound",
+    "author": "newAgentNadia",
+    "tags": [
+      "AHTsurvivor"
+    ],
+    "title": "Week 3 on the floor. Honest review.",
+    "body": "Training prepared me for maybe 30 percent of what actually happens. The other 70 percent is learning from agents next to you, reading posts like this, and staying calm when you feel out of your depth.",
+    "csat": 334,
+    "dsat": 2,
+    "time": "4d ago",
+    "comments": [
+      {
+        "author": "queenOfHolds",
+        "color": "#4f9eff",
+        "text": "You are going to be fine. The fact you are here learning puts you in the top tier."
+      },
+      {
+        "author": "coachingCarla",
+        "color": "#34d399",
+        "text": "You are exactly where you are supposed to be. Keep going."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "role": "csat-analyst",
+    "author": "talkTimeTracker",
+    "tags": [
+      "QAfeedback"
+    ],
+    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80",
+    "title": "The 3 phrases that tank CSAT most — based on 10k call analysis",
+    "body": "Analysed 10000 calls. Three phrases appear most in DSAT: That is our policy, I cannot do that, You will need to call back. All three signal helplessness. The fix is ownership language.",
+    "csat": 445,
+    "dsat": 12,
+    "time": "4d ago",
+    "comments": [
+      {
+        "author": "gradeAGrammar",
+        "color": "#fbbf24",
+        "text": "Replace I cannot with What I CAN do is — the customer hears a different agent."
+      },
+      {
+        "author": "lastResort99",
+        "color": "#ff5f1f",
+        "text": "That is our policy is the DSAT grenade. Explain the reason instead."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "role": "back-office",
+    "author": "chatCzarina",
+    "tags": [
+      "SilentCalls"
+    ],
+    "title": "4 concurrent chats. 100 percent accuracy. Here is my system.",
+    "body": "I run 4 chat queues and maintain 99.8 percent accuracy. The secret is templated responses built over 2 years, colour-coded tabs, and strict wrap-time discipline.",
+    "csat": 267,
+    "dsat": 8,
+    "time": "4d ago",
+    "comments": [
+      {
+        "author": "auxCodePoet",
+        "color": "#4f9eff",
+        "text": "Please share the template pack. My accuracy drops at 3 concurrent."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "role": "agent-inbound",
+    "author": "midnightShiftMaya",
+    "tags": [
+      "HoldMusicPTSD"
+    ],
+    "title": "Things nobody tells you about overnight shift in a call center",
+    "body": "The calls are harder. Customers are either desperate or furious. The team bond is tighter because you are surviving together. Something almost beautiful about a quiet moment at 3am between calls.",
+    "csat": 398,
+    "dsat": 6,
+    "time": "5d ago",
+    "comments": [
+      {
+        "author": "holdQueen",
+        "color": "#fb923c",
+        "text": "The overnight bond is real. My closest work friends are from night shift."
+      },
+      {
+        "author": "silentCallSam",
+        "color": "#4f9eff",
+        "text": "The 3am quiet is the only honest moment in a CC."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "role": "supervisor",
+    "author": "retentionRex",
+    "tags": [
+      "AHTsurvivor"
+    ],
+    "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80",
+    "title": "91 percent agent retention rate. Here are the 5 things I actually do.",
+    "body": "Not foosball tables. 1) Know every agent career goal. 2) Protect their breaks. 3) Fight for their pay. 4) Shield from useless meetings. 5) Celebrate publicly, coach privately.",
+    "csat": 489,
+    "dsat": 8,
+    "time": "5d ago",
+    "comments": [
+      {
+        "author": "burnoutTL",
+        "color": "#a78bfa",
+        "text": "Celebrate publicly, coach privately. Written above my desk."
+      },
+      {
+        "author": "coachingCarla",
+        "color": "#34d399",
+        "text": "Knowing every agent career goal is the foundation of everything."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "role": "wfm",
+    "author": "wfmWhisperer",
+    "tags": [
+      "WFMwoes"
+    ],
+    "title": "Erlang C explained in plain English for people who glazed over in training",
+    "body": "Erlang C answers one question: How many agents do I need so X percent of callers wait less than Y seconds? Feed it call volume, AHT, and target service level. Out comes headcount.",
+    "csat": 356,
+    "dsat": 11,
+    "time": "6d ago",
+    "comments": [
+      {
+        "author": "rosterNinja",
+        "color": "#3ddc84",
+        "text": "Finally a plain-language explanation. Sending to every new ops hire."
+      },
+      {
+        "author": "scheduleGod",
+        "color": "#ff8c55",
+        "text": "The gap is always in the AHT input. Garbage in, garbage out."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "role": "trainer",
+    "author": "trainingTerrence",
+    "tags": [
+      "ScriptKiller"
+    ],
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=800&q=80",
+    "title": "10 years training CC agents. The one thing that makes the biggest difference.",
+    "body": "Not the script. Not product knowledge. Letting agents hear themselves on a call recording in week 1, then again in week 4. The gap between those two recordings is confidence.",
+    "csat": 412,
+    "dsat": 5,
+    "time": "6d ago",
+    "comments": [
+      {
+        "author": "slidedecksurvivor",
+        "color": "#34d399",
+        "text": "Call recording playback is the most underused training tool in the industry."
+      },
+      {
+        "author": "roleplayRuler",
+        "color": "#ff8c55",
+        "text": "The agent face when they hear the difference is everything."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "role": "team-lead",
+    "author": "coachingCarla",
+    "tags": [
+      "AHTsurvivor",
+      "QAfeedback"
+    ],
+    "title": "Every 1-on-1 I run has 3 questions. Never more, never fewer.",
+    "body": "Q1: What is one call you are proud of this week? Q2: What is one moment you wish you could redo? Q3: What do you need from me right now? These three questions tell me everything.",
+    "csat": 376,
+    "dsat": 4,
+    "time": "1w ago",
+    "comments": [
+      {
+        "author": "burnoutTL",
+        "color": "#a78bfa",
+        "text": "What do you need from me right now is the question nobody asks."
+      },
+      {
+        "author": "retentionRex",
+        "color": "#4f9eff",
+        "text": "Start with pride not problems. Changes the whole energy."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "role": "agent-inbound",
+    "author": "silentCallSam",
+    "tags": [
+      "SilentCalls"
+    ],
+    "title": "Three welfare checks. Two commendations. One rule I never break.",
+    "body": "In 4 years of inbound I have had three silent calls that turned out to be welfare situations. Each time the rule was the same: stay on. Do not hang up. Do not rush to wrap. Just stay.",
+    "csat": 621,
+    "dsat": 1,
+    "time": "1w ago",
+    "comments": [
+      {
+        "author": "auxCodePoet",
+        "color": "#4f9eff",
+        "text": "Sam is the reason I tell this story in every new agent session."
+      },
+      {
+        "author": "holdMusicHero",
+        "color": "#a78bfa",
+        "text": "Training should have a dedicated module for this. Not a bullet point."
+      },
+      {
+        "author": "newAgentNadia",
+        "color": "#fb923c",
+        "text": "I read this twice. Then saved it. Then read it again. Thank you Sam."
+      }
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "great": {
+    "msg": "Amazing! Keep that energy — spread some to your team today."
+  },
+  "good": {
+    "msg": "Solid day. Stay hydrated, take your breaks."
+  },
+  "meh": {
+    "msg": "Meh days happen. Go easy on yourself. One call at a time."
+  },
+  "tough": {
+    "msg": "Sorry to hear that. You do not have to carry it alone."
+  },
+  "burnout": {
+    "msg": "That is a signal worth taking seriously. You matter more than your metrics."
+  }
+}

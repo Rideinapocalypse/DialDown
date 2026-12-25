@@ -1,0 +1,90 @@
+[
+  {
+    "id": "deescalation",
+    "label": "De-escalation tips",
+    "icon": "😤",
+    "roles": [
+      "agent-inbound",
+      "supervisor",
+      "team-lead"
+    ]
+  },
+  {
+    "id": "wfm_help",
+    "label": "WFM & scheduling",
+    "icon": "📅",
+    "roles": [
+      "wfm"
+    ]
+  },
+  {
+    "id": "qa_coaching",
+    "label": "QA & scoring help",
+    "icon": "🔍",
+    "roles": [
+      "qa",
+      "csat-analyst"
+    ]
+  },
+  {
+    "id": "career",
+    "label": "Career growth advice",
+    "icon": "🚀",
+    "roles": [
+      "supervisor",
+      "ops-manager",
+      "team-lead"
+    ]
+  },
+  {
+    "id": "scripts",
+    "label": "Script & template help",
+    "icon": "📋",
+    "roles": [
+      "trainer"
+    ]
+  },
+  {
+    "id": "burnout",
+    "label": "Burnout & wellbeing",
+    "icon": "🔥",
+    "roles": [
+      "supervisor",
+      "team-lead"
+    ]
+  },
+  {
+    "id": "tech",
+    "label": "Tech & IT issues",
+    "icon": "🖥",
+    "roles": [
+      "it-support"
+    ]
+  },
+  {
+    "id": "outbound",
+    "label": "Outbound techniques",
+    "icon": "📲",
+    "roles": [
+      "agent-outbound"
+    ]
+  },
+  {
+    "id": "escalation",
+    "label": "Escalation handling",
+    "icon": "🚨",
+    "roles": [
+      "escalation"
+    ]
+  },
+  {
+    "id": "newagent",
+    "label": "New agent guidance",
+    "icon": "🌱",
+    "roles": [
+      "trainer",
+      "team-lead",
+      "supervisor"
+    ]
+  }
+]

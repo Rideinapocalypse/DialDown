@@ -1,0 +1,263 @@
+[
+  {
+    "username": "queenOfHolds",
+    "role": "agent-inbound",
+    "color": "#4f9eff",
+    "bio": "6 years inbound. Survived Black Friday 3 times. My hold time is legendary and my empathy is real. Ask me anything about de-escalation.",
+    "joined": "Jan 2023",
+    "location": "Austin, TX",
+    "tenure": "6 years in CC"
+  },
+  {
+    "username": "gradeAGrammar",
+    "role": "qa",
+    "color": "#fbbf24",
+    "bio": "QA Analyst obsessed with calibration scores. I banned the phrase 'I understand your frustration' on my floor and CSAT went up. Words matter.",
+    "joined": "Mar 2022",
+    "location": "Remote",
+    "tenure": "8 years in QA"
+  },
+  {
+    "username": "burnoutTL",
+    "role": "team-lead",
+    "color": "#a78bfa",
+    "bio": "TL by day, existential crisis by night. I coach 14 agents, run calibrations, and somehow still believe in this industry. Ask me about 1-on-1s.",
+    "joined": "Nov 2021",
+    "location": "Chicago, IL",
+    "tenure": "5 years as TL"
+  },
+  {
+    "username": "scheduleGod",
+    "role": "wfm",
+    "color": "#ff8c55",
+    "bio": "WFM Analyst who turned shrinkage data into a leadership language. If you can visualize it, they will believe it. Erlang C is poetry.",
+    "joined": "Feb 2022",
+    "location": "Phoenix, AZ",
+    "tenure": "7 years in WFM"
+  },
+  {
+    "username": "slidedecksurvivor",
+    "role": "trainer",
+    "color": "#34d399",
+    "bio": "Trainer who killed the 3-day product dump and lived to tell the tale. Scenario-based from day one. Principles over scripts, always.",
+    "joined": "Apr 2020",
+    "location": "Nashville, TN",
+    "tenure": "9 years in training"
+  },
+  {
+    "username": "lastResort99",
+    "role": "escalation",
+    "color": "#ff5f1f",
+    "bio": "Escalation Desk specialist. Where calls go when everyone else gave up. I close cases that have been open for weeks. This is my calling.",
+    "joined": "Jun 2019",
+    "location": "Dallas, TX",
+    "tenure": "10 years in escalations"
+  },
+  {
+    "username": "dialerDreams",
+    "role": "agent-outbound",
+    "color": "#f472b6",
+    "bio": "Outbound forever. Rejected 200 times a day and still optimistic. The gatekeeper is not your enemy. Warm script, warm tone, warm close.",
+    "joined": "Aug 2023",
+    "location": "Miami, FL",
+    "tenure": "3 years outbound"
+  },
+  {
+    "username": "ctrl_alt_despair",
+    "role": "it-support",
+    "color": "#5dd6d6",
+    "bio": "IT Support for 3 CC floors. I have seen things you would not believe. Reboots do not fix souls but they fix 70% of softphone issues.",
+    "joined": "Jan 2021",
+    "location": "Seattle, WA",
+    "tenure": "6 years in CC IT"
+  },
+  {
+    "username": "holdQueen",
+    "role": "agent-inbound",
+    "color": "#fb923c",
+    "bio": "The hold button is my canvas. 5 years and 50,000 calls later, I still answer every one like it is my first. Vivaldi haunts my dreams.",
+    "joined": "Sep 2021",
+    "location": "Denver, CO",
+    "tenure": "5 years inbound"
+  },
+  {
+    "username": "rosterNinja",
+    "role": "wfm",
+    "color": "#3ddc84",
+    "bio": "I see your shrinkage and raise you a Monte Carlo simulation. Real-time adherence is my sport. Schedules are love languages.",
+    "joined": "Jul 2022",
+    "location": "Remote",
+    "tenure": "6 years in WFM"
+  },
+  {
+    "username": "calibrationQueen",
+    "role": "qa",
+    "color": "#fbbf24",
+    "bio": "12 years QA and still finding new ways calibration sessions can go wrong. Every call is a data point. Every score is a story waiting to be coached.",
+    "joined": "Mar 2020",
+    "location": "Atlanta, GA",
+    "tenure": "12 years in QA"
+  },
+  {
+    "username": "auxCodePoet",
+    "role": "agent-inbound",
+    "color": "#4f9eff",
+    "bio": "Break mode philosopher. Wrap time is sacred. I annotate every call, read every thread, and have strong opinions about the Oxford comma in customer emails.",
+    "joined": "Oct 2022",
+    "location": "Portland, OR",
+    "tenure": "4 years inbound"
+  },
+  {
+    "username": "quietSupervisor",
+    "role": "supervisor",
+    "color": "#3ddc84",
+    "bio": "I lead by listening. My 1-on-1s run long because I actually stay until the agent is done talking. Psychological safety is not a buzzword here.",
+    "joined": "May 2021",
+    "location": "Boston, MA",
+    "tenure": "8 years, 3 as supervisor"
+  },
+  {
+    "username": "holdMusicHero",
+    "role": "agent-inbound",
+    "color": "#a78bfa",
+    "bio": "I hum Vivaldi in my sleep. 4 years inbound and still moved by the human moments this job creates. Hold is not a punishment. It is a pause.",
+    "joined": "Dec 2021",
+    "location": "New Orleans, LA",
+    "tenure": "4 years inbound"
+  },
+  {
+    "username": "roleplayRuler",
+    "role": "trainer",
+    "color": "#ff8c55",
+    "bio": "7 principles. Zero scripts. My agents go from nervous to natural in 2 weeks. I roleplay every scenario until it becomes instinct, not memory.",
+    "joined": "Feb 2022",
+    "location": "Minneapolis, MN",
+    "tenure": "7 years in training"
+  },
+  {
+    "username": "FCRfanatic",
+    "role": "ops-manager",
+    "color": "#ff5f1f",
+    "bio": "Ops Manager with an obsession: First Call Resolution. I have the data, I have the graphs, and I will win any argument about AHT vs FCR with receipts.",
+    "joined": "Jun 2020",
+    "location": "San Francisco, CA",
+    "tenure": "11 years, 4 as Ops Manager"
+  },
+  {
+    "username": "newAgentNadia",
+    "role": "agent-inbound",
+    "color": "#fb923c",
+    "bio": "Week 3 on the floor. Everything is terrifying and also kind of amazing. This community has taught me more than 3 days of onboarding ever could.",
+    "joined": "Mar 2025",
+    "location": "Columbus, OH",
+    "tenure": "3 weeks (brand new!)"
+  },
+  {
+    "username": "shrinkageSlayer",
+    "role": "wfm",
+    "color": "#34d399",
+    "bio": "I reduced unplanned absence by 22% in 18 months by treating WFM as a transparency problem, not a punishment system. Data is kindness.",
+    "joined": "Aug 2021",
+    "location": "Kansas City, MO",
+    "tenure": "5 years in WFM"
+  },
+  {
+    "username": "talkTimeTracker",
+    "role": "csat-analyst",
+    "color": "#fbbf24",
+    "bio": "CSAT Analyst who has listened to 10,000 calls. If it can be measured, it happened. If it happened, I measured it. Phrases tank scores. I have the proof.",
+    "joined": "Nov 2022",
+    "location": "Remote",
+    "tenure": "5 years in CSAT analytics"
+  },
+  {
+    "username": "escalationEvelyn",
+    "role": "escalation",
+    "color": "#f472b6",
+    "bio": "Escalation specialist who speaks fluent angry customer and frustrated agent. I translate between both parties until someone feels heard. It works.",
+    "joined": "Mar 2021",
+    "location": "Philadelphia, PA",
+    "tenure": "7 years, 4 in escalations"
+  },
+  {
+    "username": "silentCallSam",
+    "role": "agent-inbound",
+    "color": "#4f9eff",
+    "bio": "3 welfare checks. 2 commendations. 1 rule: always stay on the line. This job is heavier than most people know. I carry it with purpose.",
+    "joined": "Jul 2021",
+    "location": "Louisville, KY",
+    "tenure": "4 years inbound"
+  },
+  {
+    "username": "wfmWhisperer",
+    "role": "wfm",
+    "color": "#a78bfa",
+    "bio": "Headcount is poetry. Intervals are art. I see beauty in Erlang C and meaning in service level curves. WFM is misunderstood and I am here to fix that.",
+    "joined": "Apr 2022",
+    "location": "Remote",
+    "tenure": "8 years in WFM"
+  },
+  {
+    "username": "chatCzarina",
+    "role": "back-office",
+    "color": "#ff8c55",
+    "bio": "Chat support queen running 4 concurrent threads at 99.8% accuracy. Not a bot. Just very organized, very caffeinated, and very good at tab management.",
+    "joined": "Sep 2022",
+    "location": "Remote",
+    "tenure": "5 years in chat support"
+  },
+  {
+    "username": "KPIKing",
+    "role": "ops-manager",
+    "color": "#3ddc84",
+    "bio": "Ops Manager whose happy place is a green dashboard. I track everything, optimize constantly, and genuinely believe in the power of good data to improve agent lives.",
+    "joined": "Jan 2022",
+    "location": "Houston, TX",
+    "tenure": "9 years, 3 as Ops Manager"
+  },
+  {
+    "username": "bilingualBoss",
+    "role": "agent-outbound",
+    "color": "#5dd6d6",
+    "bio": "EN/ES/FR support. Three languages, one headset, infinite patience. Code-switching mid-call is my superpower. Every customer deserves their language.",
+    "joined": "Jun 2022",
+    "location": "Los Angeles, CA",
+    "tenure": "6 years multilingual CC"
+  },
+  {
+    "username": "trainingTerrence",
+    "role": "trainer",
+    "color": "#ff5f1f",
+    "bio": "10 years training CC agents. My favourite moment is always the same: the look on a nervous new agent's face when they realize they are actually good at this.",
+    "joined": "Oct 2020",
+    "location": "Detroit, MI",
+    "tenure": "10 years in training"
+  },
+  {
+    "username": "midnightShiftMaya",
+    "role": "agent-inbound",
+    "color": "#a78bfa",
+    "bio": "Overnight shift warrior. The calls are harder at 2am but the team bond is tighter. There is something honest about the quiet between calls in the small hours.",
+    "joined": "Feb 2022",
+    "location": "Las Vegas, NV",
+    "tenure": "3 years, all nights"
+  },
+  {
+    "username": "retentionRex",
+    "role": "supervisor",
+    "color": "#4f9eff",
+    "bio": "91% agent retention rate. I know every one of my agents' career goals, protect their breaks, and fight for their pay. Turnover is a management failure.",
+    "joined": "May 2021",
+    "location": "Charlotte, NC",
+    "tenure": "7 years, 3 as supervisor"
+  },
+  {
+    "username": "coachingCarla",
+    "role": "team-lead",
+    "color": "#34d399",
+    "bio": "TL obsessed with agent development. Every 1-on-1 has 3 questions. Every coaching session has an action plan. Every action plan gets followed up. Always.",
+    "joined": "Aug 2020",
+    "location": "Tampa, FL",
+    "tenure": "6 years, 2 as TL"
+  }
+]
