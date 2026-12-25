@@ -1,0 +1,86 @@
+[
+  {
+    "id": "agent-inbound",
+    "icon": "🎧",
+    "name": "Inbound Agent",
+    "desc": "Handling the chaos daily",
+    "cls": "role-agent"
+  },
+  {
+    "id": "agent-outbound",
+    "icon": "📲",
+    "name": "Outbound Agent",
+    "desc": "Dialing for dollars",
+    "cls": "role-agent"
+  },
+  {
+    "id": "team-lead",
+    "icon": "🦁",
+    "name": "Team Lead",
+    "desc": "Sandwich between all sides",
+    "cls": "role-tl"
+  },
+  {
+    "id": "qa",
+    "icon": "🔍",
+    "name": "QA Analyst",
+    "desc": "The grammar police",
+    "cls": "role-qa"
+  },
+  {
+    "id": "wfm",
+    "icon": "📅",
+    "name": "WFM Analyst",
+    "desc": "Master of the schedule matrix",
+    "cls": "role-wfm"
+  },
+  {
+    "id": "trainer",
+    "icon": "🎓",
+    "name": "Trainer",
+    "desc": "Teaching scripts since forever",
+    "cls": "role-trainer"
+  },
+  {
+    "id": "ops-manager",
+    "icon": "📊",
+    "name": "Ops Manager",
+    "desc": "The dashboard whisperer",
+    "cls": "role-manager"
+  },
+  {
+    "id": "it-support",
+    "icon": "🖥",
+    "name": "IT Support",
+    "desc": "Have you tried turning it off?",
+    "cls": "role-it"
+  },
+  {
+    "id": "back-office",
+    "icon": "📂",
+    "name": "Back Office",
+    "desc": "Tickets and tranquility",
+    "cls": "role-back"
+  },
+  {
+    "id": "supervisor",
+    "icon": "🧑‍💼",
+    "name": "Supervisor",
+    "desc": "Approving breaks, denying feels",
+    "cls": "role-tl"
+  },
+  {
+    "id": "csat-analyst",
+    "icon": "⭐",
+    "name": "CSAT Analyst",
+    "desc": "Guarding the score",
+    "cls": "role-qa"
+  },
+  {
+    "id": "escalation",
+    "icon": "🚨",
+    "name": "Escalation Desk",
+    "desc": "Where calls go to die or fly",
+    "cls": "role-manager"
+  }
+]

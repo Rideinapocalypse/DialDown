@@ -1,0 +1,786 @@
+[
+  {
+    "term": "AHT",
+    "full": "Ortalama işlem süresi",
+    "category": "metrics",
+    "definition": "Konuşma, bekletme ve çağrı sonrası işlem süreleri toplamının karşılanan çağrı sayısına bölümüdür.",
+    "english": "Average Handle Time"
+  },
+  {
+    "term": "FCR",
+    "full": "İlk temasta çözüm",
+    "category": "metrics",
+    "definition": "Müşterinin tekrar iletişim kurmasına gerek kalmadan çözülen taleplerin oranıdır.",
+    "english": "First Call Resolution"
+  },
+  {
+    "term": "CSAT",
+    "full": "Müşteri memnuniyeti",
+    "category": "metrics",
+    "definition": "Görüşmeyi olumlu değerlendiren müşterilerin ankete katılanlar içindeki oranıdır.",
+    "english": "Customer Satisfaction Score"
+  },
+  {
+    "term": "DSAT",
+    "full": "Müşteri memnuniyetsizliği",
+    "category": "metrics",
+    "definition": "Görüşmeyi olumsuz değerlendiren müşterilerin ankete katılanlar içindeki oranıdır.",
+    "english": "Customer Dissatisfaction Score"
+  },
+  {
+    "term": "NPS",
+    "full": "Net tavsiye skoru",
+    "category": "metrics",
+    "definition": "0–10 ölçeğinde 9–10 verenlerin yüzdesinden 0–6 verenlerin yüzdesi çıkarılır.",
+    "english": "Net Promoter Score"
+  },
+  {
+    "term": "CES",
+    "full": "Müşteri çaba skoru",
+    "category": "metrics",
+    "definition": "Müşterinin sorununu çözmek için ne kadar çaba harcadığını ölçer.",
+    "english": "Customer Effort Score"
+  },
+  {
+    "term": "SLA",
+    "full": "Hizmet düzeyi anlaşması",
+    "category": "metrics",
+    "definition": "Yanıt süresi gibi ölçülebilir hizmet hedeflerini belirleyen anlaşmadır.",
+    "english": "Service Level Agreement"
+  },
+  {
+    "term": "SL",
+    "full": "Hizmet düzeyi",
+    "category": "metrics",
+    "definition": "Hedef sürede yanıtlanan çağrıların oranıdır. Örneğin çağrıların %80’ini 20 saniyede yanıtlama.",
+    "english": "Service Level"
+  },
+  {
+    "term": "ASA",
+    "full": "Ortalama yanıtlama süresi",
+    "category": "metrics",
+    "definition": "Yanıtlanan çağrıların bir temsilciye bağlanana kadar kuyrukta geçirdiği ortalama süredir.",
+    "english": "Average Speed of Answer"
+  },
+  {
+    "term": "ATT",
+    "full": "Ortalama konuşma süresi",
+    "category": "metrics",
+    "definition": "Bekletme ve çağrı sonrası işlemler hariç müşteriyle konuşulan ortalama süredir.",
+    "english": "Average Talk Time"
+  },
+  {
+    "term": "ACW",
+    "full": "Çağrı sonrası işlem",
+    "category": "metrics",
+    "definition": "Görüşme bittikten sonra not ekleme veya kaydı kapatma gibi işlerdir.",
+    "english": "After Call Work"
+  },
+  {
+    "term": "ABR",
+    "full": "Terk oranı",
+    "category": "metrics",
+    "definition": "Bir temsilci yanıtlamadan telefonu kapatan arayanların oranıdır.",
+    "english": "Abandonment Rate"
+  },
+  {
+    "term": "OCC",
+    "full": "Doluluk oranı",
+    "category": "metrics",
+    "definition": "Çağrı işleme süresinin, işlem ve çağrıya hazır bekleme süreleri toplamına oranıdır.",
+    "english": "Occupancy Rate"
+  },
+  {
+    "term": "UTIL",
+    "full": "Verimlilik oranı",
+    "category": "metrics",
+    "definition": "Ücretli çalışma süresinin üretken işlere ayrılan payıdır.",
+    "english": "Utilisation Rate"
+  },
+  {
+    "term": "TTR",
+    "full": "Çözüm süresi",
+    "category": "metrics",
+    "definition": "Sorunun ilk bildirildiği andan tamamen çözülmesine kadar geçen süredir.",
+    "english": "Time To Resolution"
+  },
+  {
+    "term": "RCR",
+    "full": "Tekrar iletişim oranı",
+    "category": "metrics",
+    "definition": "Belirli bir sürede aynı konu için tekrar iletişim kuran müşterilerin oranıdır.",
+    "english": "Repeat Contact Rate"
+  },
+  {
+    "term": "CPH",
+    "full": "Saat başına çağrı",
+    "category": "metrics",
+    "definition": "Karşılanan çağrı sayısının çalışılan saat sayısına bölümüdür.",
+    "english": "Calls Per Hour"
+  },
+  {
+    "term": "CTR",
+    "full": "Aktarım oranı",
+    "category": "metrics",
+    "definition": "Başka bir temsilciye veya birime aktarılan görüşmelerin oranıdır.",
+    "english": "Contact Transfer Rate"
+  },
+  {
+    "term": "VOC",
+    "full": "Müşterinin sesi",
+    "category": "metrics",
+    "definition": "Görüşme, anket ve şikâyetlerden toplanan geri bildirimler müşteri ihtiyaçlarını gösterir.",
+    "english": "Voice of the Customer"
+  },
+  {
+    "term": "CASE AHT",
+    "full": "Vaka başına ortalama işlem süresi",
+    "category": "metrics",
+    "definition": "Her vakayla ilgili tüm görüşmelere harcanan toplam işlem süresinin vaka sayısına bölümüdür.",
+    "english": "Case Average Handle Time"
+  },
+  {
+    "term": "DWELL",
+    "full": "Çağrılar arası bekleme",
+    "category": "metrics",
+    "definition": "Temsilcinin hazır duruma geçmesinden bir sonraki çağrının bağlanmasına kadar geçen süredir.",
+    "english": "Dwell Time"
+  },
+  {
+    "term": "TALK TIME",
+    "full": "Konuşma süresi",
+    "category": "metrics",
+    "definition": "Bekletme süreleri dışında müşteriyle doğrudan görüşülen süredir.",
+    "english": "Talk Time"
+  },
+  {
+    "term": "WFM",
+    "full": "İş gücü yönetimi",
+    "category": "wfm",
+    "definition": "Çağrı hacmini tahmin eder ve buna göre vardiyaları ve molaları planlar.",
+    "english": "Workforce Management"
+  },
+  {
+    "term": "RTA",
+    "full": "Anlık plan uyumu",
+    "category": "wfm",
+    "definition": "Temsilcinin o anki durumunu vardiya planında belirtilen etkinlikle karşılaştırır.",
+    "english": "Real-Time Adherence"
+  },
+  {
+    "term": "AHR",
+    "full": "Plana uyum oranı",
+    "category": "wfm",
+    "definition": "Planlanan etkinliğin zamanında gerçekleştirildiği sürenin toplam planlı süreye oranıdır.",
+    "english": "Adherence Rate"
+  },
+  {
+    "term": "SHRINK",
+    "full": "Kullanılamayan süre",
+    "category": "wfm",
+    "definition": "Eğitim, izin veya hastalık gibi nedenlerle çağrı alınamayan ücretli sürenin payıdır.",
+    "english": "Shrinkage"
+  },
+  {
+    "term": "FTE",
+    "full": "Tam zaman eşdeğeri",
+    "category": "wfm",
+    "definition": "Toplam çalışma saati tam zamanlı çalışma saatine bölünür. İki yarı zamanlı çalışan bir tam zamanlı çalışana eşdeğerdir.",
+    "english": "Full-Time Equivalent"
+  },
+  {
+    "term": "ERL",
+    "full": "Erlang C modeli",
+    "category": "wfm",
+    "definition": "Belirli bir çağrı hacmi için bekleme olasılığını ve personel ihtiyacını hesaplayan kuyruk modelidir.",
+    "english": "Erlang C"
+  },
+  {
+    "term": "IDP",
+    "full": "Gün içi performans",
+    "category": "wfm",
+    "definition": "Gün boyunca gerçekleşen çağrı hacmi ve hizmet düzeyini planla karşılaştırır.",
+    "english": "Intraday Performance"
+  },
+  {
+    "term": "AVAIL",
+    "full": "Hazır süre",
+    "category": "wfm",
+    "definition": "Temsilcinin sisteme bağlı ve yeni bir çağrı almaya hazır olduğu süredir.",
+    "english": "Available Time"
+  },
+  {
+    "term": "ROS",
+    "full": "Plana tam uyum",
+    "category": "wfm",
+    "definition": "Temsilcinin doğru zamanda planlanan işi yapmasıdır.",
+    "english": "Right On Schedule"
+  },
+  {
+    "term": "QM",
+    "full": "Kalite izleme",
+    "category": "quality",
+    "definition": "Görüşme ve yazışmaların ortak ölçütlere göre değerlendirilmesidir.",
+    "english": "Quality Monitoring"
+  },
+  {
+    "term": "QA",
+    "full": "Kalite güvencesi",
+    "category": "quality",
+    "definition": "Hizmet kalitesini geliştirmeye yönelik standartları, değerlendirmeleri ve koçluğu kapsar.",
+    "english": "Quality Assurance"
+  },
+  {
+    "term": "CALIB",
+    "full": "Kalibrasyon",
+    "category": "quality",
+    "definition": "Değerlendiricilerin aynı görüşmeyi puanlayıp farklılıkları karşılaştırarak ortak bir ölçüt belirlemesidir.",
+    "english": "Calibration"
+  },
+  {
+    "term": "NQS",
+    "full": "Net kalite skoru",
+    "category": "quality",
+    "definition": "Olumlu ve olumsuz değerlendirme ölçütlerini ağırlıklarına göre tek bir kalite puanında birleştirir.",
+    "english": "Net Quality Score"
+  },
+  {
+    "term": "COPC",
+    "full": "COPC performans standardı",
+    "category": "quality",
+    "definition": "Müşteri hizmetlerinde kalite, maliyet ve performans yönetimi için bir çerçevedir.",
+    "english": "Customer Operations Performance Centre"
+  },
+  {
+    "term": "TL",
+    "full": "Takım lideri",
+    "category": "operations",
+    "definition": "Ekibi günlük işlerde yönlendirir, geri bildirim verir ve zor vakalarda destek olur.",
+    "english": "Team Leader"
+  },
+  {
+    "term": "SUP",
+    "full": "Vardiya sorumlusu",
+    "category": "operations",
+    "definition": "Günlük operasyonu izler ve gerektiğinde üst seviyeye aktarılan sorunları devralır.",
+    "english": "Supervisor"
+  },
+  {
+    "term": "OPS",
+    "full": "Operasyon",
+    "category": "operations",
+    "definition": "Günlük müşteri hizmetinin yürütülmesini sağlayan süreçlerin tümüdür.",
+    "english": "Operations"
+  },
+  {
+    "term": "BPO",
+    "full": "İş süreçleri dış kaynak kullanımı",
+    "category": "operations",
+    "definition": "Telefon desteği gibi işlerin dışarıdan bir hizmet sağlayıcıya verilmesidir.",
+    "english": "Business Process Outsourcing"
+  },
+  {
+    "term": "KPI",
+    "full": "Temel performans göstergesi",
+    "category": "operations",
+    "definition": "İlk temasta çözüm veya müşteri memnuniyeti gibi bir hedefe ulaşma düzeyini ölçer.",
+    "english": "Key Performance Indicator"
+  },
+  {
+    "term": "ROI",
+    "full": "Yatırım getirisi",
+    "category": "operations",
+    "definition": "Yatırımın sağladığı net kazancın yatırım maliyetine oranıdır.",
+    "english": "Return on Investment"
+  },
+  {
+    "term": "CPC",
+    "full": "İletişim başına maliyet",
+    "category": "operations",
+    "definition": "Toplam hizmet maliyetinin karşılanan iletişim sayısına bölümüdür.",
+    "english": "Cost Per Contact"
+  },
+  {
+    "term": "SOP",
+    "full": "Standart çalışma prosedürü",
+    "category": "operations",
+    "definition": "Tekrarlanan bir işin tutarlı biçimde yapılması için belgelenmiş adımlardır.",
+    "english": "Standard Operating Procedure"
+  },
+  {
+    "term": "SME",
+    "full": "Konu uzmanı",
+    "category": "operations",
+    "definition": "Belirli bir alanda derin bilgi sahibi olup karmaşık sorularda ekibe destek veren kişidir.",
+    "english": "Subject Matter Expert"
+  },
+  {
+    "term": "L1",
+    "full": "Birinci seviye destek",
+    "category": "operations",
+    "definition": "Sık sorulan soruları ve basit sorunları karşılayan ilk destek noktasıdır.",
+    "english": "Level 1 Support"
+  },
+  {
+    "term": "L2",
+    "full": "İkinci seviye destek",
+    "category": "operations",
+    "definition": "İlk seviyede çözülemeyen sorunları inceleyen uzman ekiptir.",
+    "english": "Level 2 Support"
+  },
+  {
+    "term": "L3",
+    "full": "Üçüncü seviye destek",
+    "category": "operations",
+    "definition": "En karmaşık sorunları genellikle yazılım veya ürün ekibiyle birlikte çözen uzmanlardır.",
+    "english": "Level 3 Support"
+  },
+  {
+    "term": "BAU",
+    "full": "Olağan işleyiş",
+    "category": "operations",
+    "definition": "İstisnai durumlar ve özel projeler dışında kalan günlük çalışma düzenidir.",
+    "english": "Business As Usual"
+  },
+  {
+    "term": "PIP",
+    "full": "Performans iyileştirme planı",
+    "category": "operations",
+    "definition": "Ölçülebilir hedefleri, verilecek desteği ve ilerleme değerlendirme tarihlerini belirler.",
+    "english": "Performance Improvement Plan"
+  },
+  {
+    "term": "OOH",
+    "full": "Mesai saatleri dışında",
+    "category": "operations",
+    "definition": "Normal müşteri hizmetlerinin kapalı olduğu dönemdir.",
+    "english": "Out of Hours"
+  },
+  {
+    "term": "POC",
+    "full": "İrtibat noktası",
+    "category": "operations",
+    "definition": "Bir konu için iletişim kurulacak kişi veya birimdir.",
+    "english": "Point of Contact"
+  },
+  {
+    "term": "T&A",
+    "full": "Zaman ve devam takibi",
+    "category": "operations",
+    "definition": "İşe giriş ve çıkışları, molaları ve devamsızlıkları kaydeder.",
+    "english": "Time and Attendance"
+  },
+  {
+    "term": "EWS",
+    "full": "Erken uyarı sistemi",
+    "category": "operations",
+    "definition": "Bekleme süresinin aniden artması gibi olağan dışı gelişmeleri bildirir.",
+    "english": "Early Warning System"
+  },
+  {
+    "term": "RAG",
+    "full": "Trafik ışığı göstergesi",
+    "category": "operations",
+    "definition": "Kırmızı müdahale gerektiğini, sarı riski, yeşil ise hedefe ulaşıldığını gösterir.",
+    "english": "Red Amber Green"
+  },
+  {
+    "term": "IVR",
+    "full": "Etkileşimli sesli yanıt",
+    "category": "technology",
+    "definition": "Konuşma veya tuşlama yoluyla arayanları yönlendiren otomatik telefon menüsüdür.",
+    "english": "Interactive Voice Response"
+  },
+  {
+    "term": "ACD",
+    "full": "Otomatik çağrı dağıtımı",
+    "category": "technology",
+    "definition": "Gelen çağrıları uygunluk, öncelik ve uzmanlık gibi kurallara göre dağıtır.",
+    "english": "Automatic Call Distributor"
+  },
+  {
+    "term": "CTI",
+    "full": "Bilgisayar ve telefon entegrasyonu",
+    "category": "technology",
+    "definition": "Çağrı geldiğinde müşteri kaydını açmak gibi işlemler için telefonu yazılımla birleştirir.",
+    "english": "Computer Telephony Integration"
+  },
+  {
+    "term": "CRM",
+    "full": "Müşteri ilişkileri yönetimi",
+    "category": "technology",
+    "definition": "Müşteri bilgilerini, geçmiş görüşmeleri ve açık talepleri tek yerde yönetir.",
+    "english": "Customer Relationship Management"
+  },
+  {
+    "term": "WFO",
+    "full": "İş gücü optimizasyonu",
+    "category": "technology",
+    "definition": "Operasyonu geliştirmek için planlama, kalite değerlendirmesi ve eğitimi birleştirir.",
+    "english": "Workforce Optimisation"
+  },
+  {
+    "term": "CCaaS",
+    "full": "Bulut tabanlı çağrı merkezi",
+    "category": "technology",
+    "definition": "Sağlayıcının işlettiği ve internet üzerinden sunduğu çağrı merkezi platformudur.",
+    "english": "Contact Centre as a Service"
+  },
+  {
+    "term": "ANI",
+    "full": "Otomatik numara tanıma",
+    "category": "technology",
+    "definition": "Şebekenin arayan numarayı telefon sistemine iletmesidir.",
+    "english": "Automatic Number Identification"
+  },
+  {
+    "term": "DNIS",
+    "full": "Aranan numarayı tanıma",
+    "category": "technology",
+    "definition": "Müşterinin hangi hizmet numarasını aradığını belirleyerek doğru yönlendirmeyi sağlar.",
+    "english": "Dialled Number Identification Service"
+  },
+  {
+    "term": "VOIP",
+    "full": "İnternet üzerinden ses iletimi",
+    "category": "technology",
+    "definition": "Sesi IP ağları üzerinden veri paketleri hâlinde iletir.",
+    "english": "Voice Over Internet Protocol"
+  },
+  {
+    "term": "ASR",
+    "full": "Otomatik konuşma tanıma",
+    "category": "technology",
+    "definition": "Konuşulan kelimeleri yazıya dönüştürür.",
+    "english": "Automatic Speech Recognition"
+  },
+  {
+    "term": "NLU",
+    "full": "Doğal dil anlama",
+    "category": "technology",
+    "definition": "Müşterinin ifadesindeki amacı ve önemli bilgileri belirler.",
+    "english": "Natural Language Understanding"
+  },
+  {
+    "term": "TTS",
+    "full": "Metni sese dönüştürme",
+    "category": "technology",
+    "definition": "Yazılı metni yapay sesle okur.",
+    "english": "Text To Speech"
+  },
+  {
+    "term": "CLI",
+    "full": "Arayan numara gösterimi",
+    "category": "technology",
+    "definition": "Arayan kişinin iletilen numarasını karşı tarafın ekranında gösterir.",
+    "english": "Calling Line Identity"
+  },
+  {
+    "term": "PBX",
+    "full": "Özel telefon santrali",
+    "category": "technology",
+    "definition": "Dahili hatları birbirine ve genel telefon şebekesine bağlar.",
+    "english": "Private Branch Exchange"
+  },
+  {
+    "term": "API",
+    "full": "Uygulama programlama arayüzü",
+    "category": "technology",
+    "definition": "Uygulamaların veri alışverişi yapmasını veya birbirinin işlevlerini çağırmasını sağlayan kurallardır.",
+    "english": "Application Programming Interface"
+  },
+  {
+    "term": "DIALLER",
+    "full": "Tahminli arama sistemi",
+    "category": "technology",
+    "definition": "Temsilcilerin ne zaman uygun olacağını tahmin ederek numaraları otomatik arar.",
+    "english": "Predictive Dialler"
+  },
+  {
+    "term": "WHISPER",
+    "full": "Temsilciye özel yönlendirme",
+    "category": "technology",
+    "definition": "Takım lideri görüşme sırasında yalnızca temsilcinin duyabildiği öneriler verir.",
+    "english": "Agent Whisper"
+  },
+  {
+    "term": "BARGE",
+    "full": "Görüşmeye katılma",
+    "category": "technology",
+    "definition": "Bir yöneticinin devam eden çağrıya katılarak iki tarafla da konuşmasıdır.",
+    "english": "Call Barging"
+  },
+  {
+    "term": "SSO",
+    "full": "Tek oturum açma",
+    "category": "technology",
+    "definition": "Tek bir girişle birden fazla bağlantılı uygulamaya erişim sağlar.",
+    "english": "Single Sign-On"
+  },
+  {
+    "term": "AUX",
+    "full": "Yardımcı durum kodu",
+    "category": "callhandling",
+    "definition": "Sisteme bağlı temsilcinin mola gibi bir nedenle neden çağrı alamadığını belirtir.",
+    "english": "Auxiliary Code"
+  },
+  {
+    "term": "HOLD",
+    "full": "Bekletme süresi",
+    "category": "callhandling",
+    "definition": "Bağlantı kurulduktan sonra müşterinin görüşme içinde bekletildiği süredir.",
+    "english": "Hold Time"
+  },
+  {
+    "term": "XFER",
+    "full": "Aktarım",
+    "category": "callhandling",
+    "definition": "Devam eden görüşmeyi başka bir temsilciye veya kuyruğa yönlendirmektir.",
+    "english": "Transfer"
+  },
+  {
+    "term": "WARM",
+    "full": "Bilgilendirerek aktarım",
+    "category": "callhandling",
+    "definition": "İlk temsilci müşteriyi aktarmadan önce konuyu diğer temsilciye açıklar.",
+    "english": "Warm Transfer"
+  },
+  {
+    "term": "BLIND",
+    "full": "Doğrudan aktarım",
+    "category": "callhandling",
+    "definition": "Çağrıyı devralacak kişiyle önceden görüşmeden yapılan aktarımdır.",
+    "english": "Blind Transfer"
+  },
+  {
+    "term": "CONF",
+    "full": "Konferans görüşmesi",
+    "category": "callhandling",
+    "definition": "Üç veya daha fazla kişinin aynı görüşmeye katılmasıdır.",
+    "english": "Conference Call"
+  },
+  {
+    "term": "CB",
+    "full": "Geri arama",
+    "category": "callhandling",
+    "definition": "Müşteriyi kuyrukta bekletmek yerine örneğin daha sonra aramaktır.",
+    "english": "Callback"
+  },
+  {
+    "term": "ESCAL",
+    "full": "Üst birime iletme",
+    "category": "callhandling",
+    "definition": "Bir vakayı daha yetkili veya uzman bir birime yönlendirmektir.",
+    "english": "Escalation"
+  },
+  {
+    "term": "OB",
+    "full": "Giden çağrı",
+    "category": "callhandling",
+    "definition": "Müşteri temsilcisinin müşteriyi aramasıdır.",
+    "english": "Outbound"
+  },
+  {
+    "term": "IB",
+    "full": "Gelen çağrı",
+    "category": "callhandling",
+    "definition": "Müşterinin hizmet ekibini aramasıdır.",
+    "english": "Inbound"
+  },
+  {
+    "term": "DDI",
+    "full": "Doğrudan dahili arama",
+    "category": "callhandling",
+    "definition": "Dışarıdan arayan kişinin santral görevlisine gerek duymadan dahili hatta ulaşmasıdır.",
+    "english": "Direct Dial In"
+  },
+  {
+    "term": "DND",
+    "full": "Rahatsız etmeyin",
+    "category": "callhandling",
+    "definition": "Gelen çağrıları veya bildirimleri geçici olarak engelleyen durumdur.",
+    "english": "Do Not Disturb"
+  },
+  {
+    "term": "BLENDED",
+    "full": "Karma çağrı temsilcisi",
+    "category": "callhandling",
+    "definition": "Hem gelen çağrıları karşılayan hem de dış arama yapan temsilcidir.",
+    "english": "Blended Agent"
+  },
+  {
+    "term": "L&D",
+    "full": "Öğrenme ve gelişim",
+    "category": "training",
+    "definition": "Mesleki bilgi ve becerileri geliştiren eğitim programlarıdır.",
+    "english": "Learning and Development"
+  },
+  {
+    "term": "OJT",
+    "full": "İş başında eğitim",
+    "category": "training",
+    "definition": "Yeni görevleri gerçek iş ortamında rehberlik eşliğinde öğrenmektir.",
+    "english": "On the Job Training"
+  },
+  {
+    "term": "NESTING",
+    "full": "Gözetimli uyum dönemi",
+    "category": "training",
+    "definition": "Yeni temsilcilerin eğitimden sonra ilk gerçek görüşmelerini yakın destekle yürüttüğü dönemdir.",
+    "english": "Nesting Period"
+  },
+  {
+    "term": "TTP",
+    "full": "Yetkinliğe ulaşma süresi",
+    "category": "training",
+    "definition": "Eğitimin başlangıcından beklenen performansa ulaşılmasına kadar geçen süredir.",
+    "english": "Time To Proficiency"
+  },
+  {
+    "term": "1-2-1",
+    "full": "Bire bir görüşme",
+    "category": "training",
+    "definition": "Yönetici ve çalışanın hedefleri ve destek ihtiyaçlarını düzenli olarak konuşmasıdır.",
+    "english": "One to One"
+  },
+  {
+    "term": "PDR",
+    "full": "Performans ve gelişim değerlendirmesi",
+    "category": "training",
+    "definition": "Sonuçların birlikte incelendiği ve sonraki gelişim adımlarının planlandığı görüşmedir.",
+    "english": "Performance and Development Review"
+  },
+  {
+    "term": "PDP",
+    "full": "Kişisel gelişim planı",
+    "category": "training",
+    "definition": "Mesleki gelişim için öğrenme hedeflerini, eylemleri ve tarihleri belirler.",
+    "english": "Personal Development Plan"
+  },
+  {
+    "term": "ROE",
+    "full": "İletişim kuralları",
+    "category": "training",
+    "definition": "Üslubu, yetki sınırlarını, üst birime aktarım koşullarını ve yasak işlemleri belirler.",
+    "english": "Rules of Engagement"
+  },
+  {
+    "term": "GDPR",
+    "full": "Genel Veri Koruma Tüzüğü",
+    "category": "compliance",
+    "definition": "Kişisel verilerin işlenmesini ve ilgili kişilerin haklarını düzenleyen AB mevzuatıdır.",
+    "english": "General Data Protection Regulation"
+  },
+  {
+    "term": "PCI",
+    "full": "Ödeme kartları sektörü",
+    "category": "compliance",
+    "definition": "PCI DSS güvenlik standardı ödeme kartı verilerinin korunmasına ilişkin kuralları belirler.",
+    "english": "Payment Card Industry"
+  },
+  {
+    "term": "FCA",
+    "full": "Birleşik Krallık Finansal Davranış Otoritesi",
+    "category": "compliance",
+    "definition": "Birleşik Krallık’ta finans kuruluşlarının faaliyetlerini denetleyen kurumdur.",
+    "english": "Financial Conduct Authority"
+  },
+  {
+    "term": "TCF",
+    "full": "Müşterilere adil davranma",
+    "category": "compliance",
+    "definition": "Birleşik Krallık’ta finansal hizmetlerde adil sonuçları ve açık bilgilendirmeyi amaçlayan ilkedir.",
+    "english": "Treating Customers Fairly"
+  },
+  {
+    "term": "DPA",
+    "full": "Birleşik Krallık Veri Koruma Yasası",
+    "category": "compliance",
+    "definition": "Birleşik Krallık’ta kişisel verilerin kullanımını düzenleyen ve UK GDPR’yi tamamlayan yasadır.",
+    "english": "Data Protection Act"
+  },
+  {
+    "term": "DNCR",
+    "full": "Aranmak istemeyenler listesi",
+    "category": "compliance",
+    "definition": "Geçerli kurallar uyarınca pazarlama araması yapılmaması gereken numaraların kaydıdır.",
+    "english": "Do Not Call Registry"
+  },
+  {
+    "term": "PII",
+    "full": "Kimliği belirleyici bilgiler",
+    "category": "compliance",
+    "definition": "Bir kişinin doğrudan veya dolaylı olarak tanınmasını sağlayan bilgilerdir.",
+    "english": "Personally Identifiable Information"
+  },
+  {
+    "term": "DEAD AIR",
+    "full": "Açıklamasız sessizlik",
+    "category": "jargon",
+    "definition": "Görüşmede müşterinin ne olduğunu bilmeden beklediği uzun sessizliktir.",
+    "english": "Dead Air"
+  },
+  {
+    "term": "CALL FLOW",
+    "full": "Görüşme akışı",
+    "category": "jargon",
+    "definition": "Selamlamadan talebin anlaşılması ve çözümüne, ardından kapanışa uzanan adımlardır.",
+    "english": "Call Flow"
+  },
+  {
+    "term": "SCREEN POP",
+    "full": "Otomatik kayıt açma",
+    "category": "jargon",
+    "definition": "Çağrı geldiğinde sistemin ilgili müşteri bilgilerini ekranda açmasıdır.",
+    "english": "Screen Pop"
+  },
+  {
+    "term": "QUEUE",
+    "full": "Kuyruk",
+    "category": "jargon",
+    "definition": "Uygun bir temsilciye bağlanmayı bekleyen çağrılar veya taleplerdir.",
+    "english": "Queue"
+  },
+  {
+    "term": "SKILL",
+    "full": "Yetkinlik grubu",
+    "category": "jargon",
+    "definition": "Dil veya ürün bilgisi gibi ortak becerilerle belirli talepleri karşılayan ekip üyeleridir.",
+    "english": "Skill Group"
+  },
+  {
+    "term": "FLOOR",
+    "full": "Operasyon alanı",
+    "category": "jargon",
+    "definition": "Ekibin müşteri görüşmelerini yürüttüğü çalışma alanıdır.",
+    "english": "The Floor"
+  },
+  {
+    "term": "CHERRY PICKING",
+    "full": "Kolay işleri seçme",
+    "category": "jargon",
+    "definition": "Zor vakaları başkalarına bırakarak kolay talepleri tercih etmektir.",
+    "english": "Cherry Picking"
+  },
+  {
+    "term": "WRAP",
+    "full": "Kapanış işlem süresi",
+    "category": "jargon",
+    "definition": "Görüşmeden sonra notları tamamlama ve kaydı kapatma süresidir.",
+    "english": "Wrap Time"
+  },
+  {
+    "term": "HOT TRANSFER",
+    "full": "Tanıştırarak aktarım",
+    "category": "jargon",
+    "definition": "İlk temsilci müşteriyi yeni temsilciyle tanıştırana kadar hatta kalır.",
+    "english": "Hot Transfer"
+  },
+  {
+    "term": "NESTING",
+    "full": "Destekli başlangıç",
+    "category": "jargon",
+    "definition": "Yeni temsilcilerin deneyimli çalışanların desteğiyle ilk gerçek görüşmelerini yaptığı aşamadır.",
+    "english": "Nesting"
+  }
+]

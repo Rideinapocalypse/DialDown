@@ -1,0 +1,117 @@
+[
+  {
+    "id": 1,
+    "name": "Entschuldigung für einen Rechnungsfehler",
+    "cat": "apology",
+    "channels": {
+      "email": true,
+      "phone": true,
+      "chat": true
+    },
+    "tags": [
+      "billing",
+      "refund"
+    ],
+    "body": "Guten Tag [Name],\n\nes tut mir leid, dass uns bei Ihrer Rechnung ein Fehler unterlaufen ist. Ich konnte [Problem] bestätigen und habe Folgendes veranlasst: [Schritte]. Die Korrektur sollte in 3–5 Werktagen sichtbar sein.\n\nFreundliche Grüße\n[Mein Name]"
+  },
+  {
+    "id": 2,
+    "name": "Weitere Angaben erfragen",
+    "cat": "info",
+    "channels": {
+      "email": true,
+      "phone": false,
+      "chat": true
+    },
+    "tags": [
+      "info",
+      "verification"
+    ],
+    "body": "Guten Tag [Name],\n\nvielen Dank für Ihre Nachricht zu [Thema]. Damit ich Ihnen weiterhelfen kann, brauche ich noch folgende Angaben:\n1. [Angabe 1]\n2. [Angabe 2]\n\nFreundliche Grüße\n[Mein Name]"
+  },
+  {
+    "id": 3,
+    "name": "Übergabe an die Fachabteilung",
+    "cat": "escalation",
+    "channels": {
+      "email": true,
+      "phone": false,
+      "chat": false
+    },
+    "tags": [
+      "escalation"
+    ],
+    "body": "Guten Tag [Name],\n\nich leite Ihre Anfrage zu [Thema] an unser Fachteam weiter. Ihre Vorgangsnummer lautet [Nummer]. Das Team meldet sich innerhalb von [Zeitraum].\n\nFreundliche Grüße\n[Mein Name]"
+  },
+  {
+    "id": 4,
+    "name": "Nach der Lösung nachfragen",
+    "cat": "followup",
+    "channels": {
+      "email": true,
+      "phone": true,
+      "chat": false
+    },
+    "tags": [
+      "follow-up"
+    ],
+    "body": "Guten Tag [Name],\n\nwir haben Ihr Anliegen zu [Thema] am [Datum] bearbeitet. Funktioniert jetzt alles wie erwartet?\n\nFreundliche Grüße\n[Mein Name]"
+  },
+  {
+    "id": 5,
+    "name": "Gespräch abschließen",
+    "cat": "closing",
+    "channels": {
+      "email": false,
+      "phone": true,
+      "chat": true
+    },
+    "tags": [
+      "closing"
+    ],
+    "body": "[Name], ich fasse noch einmal zusammen: [Zusammenfassung]. Kann ich sonst noch etwas für Sie tun? Vielen Dank für Ihren Anruf und einen schönen Tag!"
+  },
+  {
+    "id": 6,
+    "name": "Wartezeit ankündigen",
+    "cat": "hold",
+    "channels": {
+      "email": false,
+      "phone": true,
+      "chat": false
+    },
+    "tags": [
+      "hold"
+    ],
+    "body": "[Name], darf ich Sie für höchstens [Dauer] in die Warteschleife legen?\n\nVielen Dank für Ihre Geduld. Folgendes habe ich herausgefunden: [Ergebnis]."
+  },
+  {
+    "id": 7,
+    "name": "Entschuldigung für einen Ausfall",
+    "cat": "apology",
+    "channels": {
+      "email": true,
+      "phone": true,
+      "chat": true
+    },
+    "tags": [
+      "outage",
+      "service"
+    ],
+    "body": "Guten Tag [Name],\n\nfür die Störung am [Datum] entschuldige ich mich. Die Ursache war [Erklärung]. Als Entgegenkommen bieten wir Ihnen [Ausgleich] an.\n\nFreundliche Grüße\n[Mein Name]"
+  },
+  {
+    "id": 8,
+    "name": "Chat weiterleiten",
+    "cat": "hold",
+    "channels": {
+      "email": false,
+      "phone": false,
+      "chat": true
+    },
+    "tags": [
+      "transfer"
+    ],
+    "body": "Hallo [Name]! Ich verbinde Sie wegen [Thema] mit [Kontakt] aus der Abteilung [Abteilung]. Ich habe bereits alle Informationen weitergegeben, damit Sie nichts wiederholen müssen."
+  }
+]

@@ -1,0 +1,118 @@
+[
+  {
+    "id": 101,
+    "role": "agent-inbound",
+    "author": "ahtavcisi_ayse",
+    "tags": [
+      "AHTsurvivor"
+    ],
+    "title": "Türkiye'de çağrı merkezinde zor müşteri nasıl yönetilir — 7 yılda öğrendiklerim",
+    "body": "Müşteri öfkeliyse önce sustum, dinledim. Türkçede 'anlıyorum' çok kullanılıyor ama müşteri bunu robotik buluyor. Bunun yerine 'Bu gerçekten sinir bozucu olmalı' gibi spesifik bir empati kurun. Fark yaratıyor.",
+    "csat": 187,
+    "dsat": 8,
+    "time": "3s önce",
+    "comments": [
+      {
+        "author": "ekip_lideri_emre",
+        "color": "#52e08a",
+        "text": "Kesinlikle katılıyorum. Ekibimde bu geçişi yaptık, CSAT 0.4 puan arttı."
+      },
+      {
+        "author": "kalite_kral",
+        "color": "#e0b452",
+        "text": "QA perspektifinden: bu cümleyi kullandığında değerlendirmede de artı puan alıyorsun."
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "role": "wfm",
+    "author": "wfm_ustasi",
+    "tags": [
+      "WFMwoes"
+    ],
+    "title": "Türkiye'de planlama yaparken Ramazan ayını hesaba katmak",
+    "body": "Ramazan döneminde çağrı hacmi sabah 9-11 arası dramatik düşüyor, akşam iftardan sonra patlıyor. Bu dönem için ayrı bir shrinkage modeli kurdum. Paylaşmak isteyen var mı?",
+    "csat": 143,
+    "dsat": 4,
+    "time": "5s önce",
+    "comments": [
+      {
+        "author": "ekip_lideri_emre",
+        "color": "#52e08a",
+        "text": "Paylaşabilirsen çok işe yarar, her yıl bu dönemi tahmin etmekte zorlanıyoruz."
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "role": "team-lead",
+    "author": "ekip_lideri_emre",
+    "tags": [
+      "AHTsurvivor",
+      "QAfeedback"
+    ],
+    "title": "14 kişilik ekipte motivasyonu yüksek tutmanın 3 yolu",
+    "body": "1) Her sabah kısa bir 'kazanç paylaşımı' — dünkü en iyi çağrıyı anlatıyoruz. 2) KPI baskısından önce insanı görüyoruz. 3) Burn-out işaretlerini erken fark ediyoruz. Türk çağrı merkezlerinde bu kültür hâlâ yeterince gelişmedi.",
+    "csat": 234,
+    "dsat": 11,
+    "time": "1g önce",
+    "comments": [
+      {
+        "author": "ahtavcisi_ayse",
+        "color": "#e05252",
+        "text": "'Kazanç paylaşımı' fikri harikaymış, hemen deneyeceğim."
+      },
+      {
+        "author": "uzaktan_uzman",
+        "color": "#a852e0",
+        "text": "Uzaktan ekiplerde bu çok daha önemli, ekran arkasındaki insanı görmek zor."
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "role": "qa",
+    "author": "kalite_kral",
+    "tags": [
+      "QAfeedback"
+    ],
+    "title": "'Anlıyorum efendim' — Türk çağrı merkezlerinin AHT katili",
+    "body": "10.000 çağrı dinledim. En çok DSAT alan cümle bu. Müşteri bunu sahte buluyor. Yerine 'Bu durumu sizin için hemen çözeyim' deneyin. Spesifik, sahiplenme odaklı, güçlü.",
+    "csat": 312,
+    "dsat": 6,
+    "time": "2g önce",
+    "comments": [
+      {
+        "author": "ahtavcisi_ayse",
+        "color": "#e05252",
+        "text": "Haklısın, bu cümleyi kaldırdığımızda gerçekten fark oluyor."
+      },
+      {
+        "author": "wfm_ustasi",
+        "color": "#52a8e0",
+        "text": "QA skorları bu değişimle nasıl etkilendi, veri var mı?"
+      }
+    ]
+  },
+  {
+    "id": 105,
+    "role": "agent-inbound",
+    "author": "uzaktan_uzman",
+    "tags": [
+      "SilentCalls"
+    ],
+    "title": "Evden çalışan çağrı merkezi temsilcisi olarak sessiz çağrıları nasıl yönetiyorum",
+    "body": "Ofisteki gibi destek yokken sessiz bir çağrı alıyorsun — yalnız hissediyorsun. Protokolüm: iki kez duyuru, hatta 'Eğer beni duyuyorsanız bir tuşa basın' diyorum. Bu cümle hayat kurtarıyor.",
+    "csat": 198,
+    "dsat": 3,
+    "time": "3g önce",
+    "comments": [
+      {
+        "author": "ahtavcisi_ayse",
+        "color": "#e05252",
+        "text": "Uzaktan çalışanlara bu protokol mutlaka öğretilmeli."
+      }
+    ]
+  }
+]

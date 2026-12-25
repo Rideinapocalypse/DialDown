@@ -1,0 +1,62 @@
+[
+  {
+    "id": "first_post",
+    "icon": "✍️",
+    "name": "First Post",
+    "desc": "Shared your first post with the community"
+  },
+  {
+    "id": "csat_king",
+    "icon": "😊",
+    "name": "CSAT King",
+    "desc": "Your posts earned 500+ total CSAT votes"
+  },
+  {
+    "id": "silent_hero",
+    "icon": "🔇",
+    "name": "Silent Hero",
+    "desc": "Read the Silent Call field guide post"
+  },
+  {
+    "id": "aht_survivor",
+    "icon": "⏱️",
+    "name": "AHT Survivor",
+    "desc": "Read 3+ AHTsurvivor posts"
+  },
+  {
+    "id": "commentator",
+    "icon": "💬",
+    "name": "Commentator",
+    "desc": "Left 5+ comments in the community"
+  },
+  {
+    "id": "veteran",
+    "icon": "🎖️",
+    "name": "CC Veteran",
+    "desc": "Been a member for 30+ days"
+  },
+  {
+    "id": "game_legend",
+    "icon": "🎮",
+    "name": "Game Legend",
+    "desc": "Scored 800+ points in AHT Runner"
+  },
+  {
+    "id": "night_owl",
+    "icon": "🦉",
+    "name": "Night Owl",
+    "desc": "Read the Midnight Shift Maya post"
+  },
+  {
+    "id": "top_voice",
+    "icon": "📣",
+    "name": "Top Voice",
+    "desc": "One post earned 200+ CSAT votes"
+  },
+  {
+    "id": "template_pro",
+    "icon": "📝",
+    "name": "Template Pro",
+    "desc": "Used or created 3+ templates"
+  }
+]

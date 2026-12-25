@@ -1,0 +1,3 @@
+const projectUrl = 'https://tbmdhjehekzectekzhya.supabase.co';
+const anonKey =
+    'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRibWRoamVoZWt6ZWN0ZWt6aHlhIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ2MDU2NTUsImV4cCI6MjA5MDE4MTY1NX0.hHKpH2Aw6dR77Cxg1guelJXaVWFqNc16jdO_hSXsgWY';

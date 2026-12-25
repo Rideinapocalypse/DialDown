@@ -1,0 +1,82 @@
+[
+  {
+    "caller": "Margaret, 68",
+    "type": "Billing Dispute · Nuclear ☢️",
+    "opening": "Good morning I have been charged TWICE for the same thing and I want to speak to a manager RIGHT NOW. My neighbour told me this happened to her too.",
+    "escalation": "That is absolutely NOT good enough. I have been a customer for 23 years. TWENTY THREE YEARS.",
+    "resolution": "Well... I suppose if you can sort it today. But I'm writing a letter.",
+    "anger": 5
+  },
+  {
+    "caller": "Dave, 29",
+    "type": "Technical Issue · Confused 😵",
+    "opening": "Hi yeah so my internet keeps going off every time I turn on the microwave. Is that normal? It's a new microwave.",
+    "escalation": "I bought the microwave from Argos. Is that relevant? Should I return it? My mum says it's the router.",
+    "resolution": "Oh wow. So I just need to move the router. That's it? I feel a bit silly now.",
+    "anger": 2
+  },
+  {
+    "caller": "Karen, 45",
+    "type": "Complaint · Irate 🔥",
+    "opening": "I want to make a formal complaint. Your agent last week told me I could get a refund. I have the reference number. Are you ready? It's 4-7-7...",
+    "escalation": "No no no, he SAID refund. I heard him say refund. Are you calling me a liar?",
+    "resolution": "Fine. Fine. But I want it in writing.",
+    "anger": 4
+  },
+  {
+    "caller": "Gerald, 77",
+    "type": "Cancellation · Emotional 😢",
+    "opening": "Hello dear, I'd like to cancel my subscription. My wife used to handle all this and... well. She passed in January.",
+    "escalation": "I just don't really need it anymore. It was her thing really.",
+    "resolution": "You're very kind, dear. Actually, could you just reduce it? I might keep it for the photos.",
+    "anger": 1
+  },
+  {
+    "caller": "Zara, 22",
+    "type": "Influencer Complaint · Threatening 📱",
+    "opening": "Hi so I've been waiting 45 minutes and I have 80,000 followers on TikTok and I will literally post about this if this isn't resolved in the next five minutes.",
+    "escalation": "I'm filming this right now by the way. Just so you know.",
+    "resolution": "Okay but like, can you send me something free? For the inconvenience?",
+    "anger": 3
+  },
+  {
+    "caller": "Brian, 52",
+    "type": "Wrong Number · Persistent 📞",
+    "opening": "Hello is this the council? I need to report a pothole. It's been there three months.",
+    "escalation": "Well you sound like the council. Can you just note it down anyway?",
+    "resolution": "Oh right. Well do you have the council number? The pothole is really bad.",
+    "anger": 1
+  },
+  {
+    "caller": "Priya, 34",
+    "type": "Fraud Alert · Panicking 🚨",
+    "opening": "Oh thank goodness you answered, I think I've been scammed. Someone called me pretending to be you and I gave them... I think I gave them my details.",
+    "escalation": "I know, I know, I shouldn't have. I'm so stupid. Can you cancel everything?",
+    "resolution": "Yes please cancel it all. Everything. I'll use cash from now on.",
+    "anger": 2
+  },
+  {
+    "caller": "Mike, 41",
+    "type": "Upgrade Call · Suspicious 🤨",
+    "opening": "Before you say anything — I know you're going to try to sell me something. So just tell me the price and we can skip the speech.",
+    "escalation": "Right. And what's the catch? There's always a catch.",
+    "resolution": "Fine. But if I see any hidden charges I'm coming back and I'll be much less friendly.",
+    "anger": 3
+  },
+  {
+    "caller": "Dorothy, 81",
+    "type": "Password Reset · Patient 👵",
+    "opening": "Hello dear, it says my password is wrong but I'm typing it in exactly as it says on my post-it note. P-A-S-S... oh wait, is that a zero or an O?",
+    "escalation": "My grandson set it up. He wrote it down but his handwriting is terrible. Could it be the letter O?",
+    "resolution": "Oh it worked! Oh how marvellous. You're a genius! What did you say your name was?",
+    "anger": 1
+  },
+  {
+    "caller": "Ahmed, 38",
+    "type": "Billing · Evidence Prepared 📋",
+    "opening": "Good afternoon. I have a spreadsheet here with every charge going back fourteen months. I've highlighted the discrepancies in yellow. Shall I start from January?",
+    "escalation": "Yes I'll wait while you pull up the account. I have all day. I took the afternoon off for this.",
+    "resolution": "I'll need that in writing, the refund amount, the reference number, your name, and your employee ID please.",
+    "anger": 4
+  }
+]

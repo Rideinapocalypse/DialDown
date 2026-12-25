@@ -1,0 +1,786 @@
+[
+  {
+    "term": "AHT",
+    "full": "Durchschnittliche Bearbeitungszeit",
+    "category": "metrics",
+    "definition": "Gespräch, Haltezeit und Nacharbeit zusammen, geteilt durch die Zahl der bearbeiteten Kontakte.",
+    "english": "Average Handle Time"
+  },
+  {
+    "term": "FCR",
+    "full": "Lösung beim ersten Kontakt",
+    "category": "metrics",
+    "definition": "Anteil der Anliegen, die ohne erneute Kontaktaufnahme gelöst werden.",
+    "english": "First Call Resolution"
+  },
+  {
+    "term": "CSAT",
+    "full": "Kundenzufriedenheit",
+    "category": "metrics",
+    "definition": "Anteil der Befragten, die ihren Kontakt positiv bewerten.",
+    "english": "Customer Satisfaction Score"
+  },
+  {
+    "term": "DSAT",
+    "full": "Kundenunzufriedenheit",
+    "category": "metrics",
+    "definition": "Anteil der Befragten, die ihren Kontakt negativ bewerten.",
+    "english": "Customer Dissatisfaction Score"
+  },
+  {
+    "term": "NPS",
+    "full": "Weiterempfehlungswert",
+    "category": "metrics",
+    "definition": "Anteil der Befürworter (9–10) abzüglich des Anteils der Kritiker (0–6) auf einer Skala von 0 bis 10.",
+    "english": "Net Promoter Score"
+  },
+  {
+    "term": "CES",
+    "full": "Kundenaufwand",
+    "category": "metrics",
+    "definition": "Misst, wie leicht oder schwer es für Kunden war, ihr Anliegen zu klären.",
+    "english": "Customer Effort Score"
+  },
+  {
+    "term": "SLA",
+    "full": "Vereinbarung zur Servicequalität",
+    "category": "metrics",
+    "definition": "Legt messbare Ziele fest, etwa wie schnell das Team auf Anfragen reagieren muss.",
+    "english": "Service Level Agreement"
+  },
+  {
+    "term": "SL",
+    "full": "Servicegrad",
+    "category": "metrics",
+    "definition": "Anteil der Anrufe, die innerhalb der Zielzeit angenommen werden, etwa 80 % in 20 Sekunden.",
+    "english": "Service Level"
+  },
+  {
+    "term": "ASA",
+    "full": "Durchschnittliche Wartezeit bis zur Annahme",
+    "category": "metrics",
+    "definition": "Mittlere Zeit, die angenommene Anrufe zuvor in der Warteschlange verbracht haben.",
+    "english": "Average Speed of Answer"
+  },
+  {
+    "term": "ATT",
+    "full": "Durchschnittliche Gesprächszeit",
+    "category": "metrics",
+    "definition": "Mittlere Dauer des direkten Gesprächs ohne Haltezeit und Nacharbeit.",
+    "english": "Average Talk Time"
+  },
+  {
+    "term": "ACW",
+    "full": "Nachbearbeitung",
+    "category": "metrics",
+    "definition": "Aufgaben nach dem Gespräch, etwa Notizen erfassen oder einen Fall abschließen.",
+    "english": "After Call Work"
+  },
+  {
+    "term": "ABR",
+    "full": "Abbruchquote",
+    "category": "metrics",
+    "definition": "Anteil der Anrufenden, die auflegen, bevor das Team abnimmt.",
+    "english": "Abandonment Rate"
+  },
+  {
+    "term": "OCC",
+    "full": "Auslastung",
+    "category": "metrics",
+    "definition": "Anteil der besetzten Zeit an der Summe aus Bearbeitungszeit und verfügbarer Wartezeit.",
+    "english": "Occupancy Rate"
+  },
+  {
+    "term": "UTIL",
+    "full": "Produktivzeitanteil",
+    "category": "metrics",
+    "definition": "Anteil der bezahlten Arbeitszeit, der für produktive Aufgaben eingesetzt wird.",
+    "english": "Utilisation Rate"
+  },
+  {
+    "term": "TTR",
+    "full": "Zeit bis zur Lösung",
+    "category": "metrics",
+    "definition": "Zeitraum von der ersten Meldung bis zur vollständigen Lösung des Problems.",
+    "english": "Time To Resolution"
+  },
+  {
+    "term": "RCR",
+    "full": "Wiederkontaktquote",
+    "category": "metrics",
+    "definition": "Anteil der Kunden, die sich im Messzeitraum wegen desselben Anliegens erneut melden.",
+    "english": "Repeat Contact Rate"
+  },
+  {
+    "term": "CPH",
+    "full": "Anrufe pro Stunde",
+    "category": "metrics",
+    "definition": "Zahl der bearbeiteten Anrufe geteilt durch die geleisteten Stunden.",
+    "english": "Calls Per Hour"
+  },
+  {
+    "term": "CTR",
+    "full": "Weiterleitungsquote",
+    "category": "metrics",
+    "definition": "Anteil der Kontakte, die an eine andere Person oder Abteilung übergeben werden.",
+    "english": "Contact Transfer Rate"
+  },
+  {
+    "term": "VOC",
+    "full": "Kundenstimme",
+    "category": "metrics",
+    "definition": "Feedback aus Gesprächen, Umfragen und Beschwerden zeigt, was Kunden erwarten und erleben.",
+    "english": "Voice of the Customer"
+  },
+  {
+    "term": "CASE AHT",
+    "full": "Durchschnittliche Bearbeitungszeit je Fall",
+    "category": "metrics",
+    "definition": "Gesamter Bearbeitungsaufwand über alle Kontakte eines Falls, gemittelt über alle Fälle.",
+    "english": "Case Average Handle Time"
+  },
+  {
+    "term": "DWELL",
+    "full": "Leerlauf zwischen Anrufen",
+    "category": "metrics",
+    "definition": "Zeit vom Wechsel in den Status „verfügbar“ bis zum nächsten verbundenen Anruf.",
+    "english": "Dwell Time"
+  },
+  {
+    "term": "TALK TIME",
+    "full": "Gesprächszeit",
+    "category": "metrics",
+    "definition": "Zeit, in der Kunde und Servicekraft direkt sprechen. Wartephasen zählen nicht mit.",
+    "english": "Talk Time"
+  },
+  {
+    "term": "WFM",
+    "full": "Personaleinsatzplanung",
+    "category": "wfm",
+    "definition": "Prognostiziert das Kontaktvolumen und plant passende Schichten und Pausen.",
+    "english": "Workforce Management"
+  },
+  {
+    "term": "RTA",
+    "full": "Planeinhaltung in Echtzeit",
+    "category": "wfm",
+    "definition": "Vergleicht den aktuellen Status der Mitarbeitenden mit der geplanten Tätigkeit.",
+    "english": "Real-Time Adherence"
+  },
+  {
+    "term": "AHR",
+    "full": "Planeinhaltungsquote",
+    "category": "wfm",
+    "definition": "Anteil der geplanten Zeit, in der die vorgesehene Tätigkeit tatsächlich ausgeführt wird.",
+    "english": "Adherence Rate"
+  },
+  {
+    "term": "SHRINK",
+    "full": "Nicht verfügbare Arbeitszeit",
+    "category": "wfm",
+    "definition": "Anteil der bezahlten Zeit ohne Kundenkontakt, etwa wegen Schulungen, Urlaub oder Krankheit.",
+    "english": "Shrinkage"
+  },
+  {
+    "term": "FTE",
+    "full": "Vollzeitäquivalent",
+    "category": "wfm",
+    "definition": "Gesamtstunden geteilt durch die regulären Stunden einer Vollzeitstelle. Zwei halbe Stellen ergeben eine volle.",
+    "english": "Full-Time Equivalent"
+  },
+  {
+    "term": "ERL",
+    "full": "Erlang-C-Modell",
+    "category": "wfm",
+    "definition": "Warteschlangenmodell zur Schätzung von Wartewahrscheinlichkeit und Personalbedarf bei einem gegebenen Anrufvolumen.",
+    "english": "Erlang C"
+  },
+  {
+    "term": "IDP",
+    "full": "Tagesverlauf",
+    "category": "wfm",
+    "definition": "Vergleicht tatsächliches Kontaktvolumen und Servicegrad im Tagesverlauf mit der Planung.",
+    "english": "Intraday Performance"
+  },
+  {
+    "term": "AVAIL",
+    "full": "Verfügbare Zeit",
+    "category": "wfm",
+    "definition": "Zeit, in der eine Servicekraft angemeldet und bereit für den nächsten Kontakt ist.",
+    "english": "Available Time"
+  },
+  {
+    "term": "ROS",
+    "full": "Planmäßiger Einsatz",
+    "category": "wfm",
+    "definition": "Die Person führt zum vorgesehenen Zeitpunkt genau die geplante Tätigkeit aus.",
+    "english": "Right On Schedule"
+  },
+  {
+    "term": "QM",
+    "full": "Qualitätskontrolle",
+    "category": "quality",
+    "definition": "Gespräche und Nachrichten werden anhand einheitlicher Kriterien bewertet.",
+    "english": "Quality Monitoring"
+  },
+  {
+    "term": "QA",
+    "full": "Qualitätssicherung",
+    "category": "quality",
+    "definition": "Umfasst Standards, Bewertungen und Coaching zur Verbesserung der Servicequalität.",
+    "english": "Quality Assurance"
+  },
+  {
+    "term": "CALIB",
+    "full": "Bewertungsabgleich",
+    "category": "quality",
+    "definition": "Mehrere Prüfer bewerten denselben Kontakt und gleichen ihre Maßstäbe ab.",
+    "english": "Calibration"
+  },
+  {
+    "term": "NQS",
+    "full": "Nettoqualitätswert",
+    "category": "quality",
+    "definition": "Fasst gewichtete positive und negative Bewertungskriterien zu einem Qualitätswert zusammen.",
+    "english": "Net Quality Score"
+  },
+  {
+    "term": "COPC",
+    "full": "COPC-Leistungsstandard",
+    "category": "quality",
+    "definition": "Rahmenwerk für die Steuerung von Qualität, Kosten und Leistung im Kundenservice.",
+    "english": "Customer Operations Performance Centre"
+  },
+  {
+    "term": "TL",
+    "full": "Teamleitung",
+    "category": "operations",
+    "definition": "Begleitet das Team im Alltag, gibt Feedback und unterstützt bei schwierigen Fällen.",
+    "english": "Team Leader"
+  },
+  {
+    "term": "SUP",
+    "full": "Schichtleitung",
+    "category": "operations",
+    "definition": "Überwacht den laufenden Betrieb und übernimmt bei Bedarf eskalierte Anliegen.",
+    "english": "Supervisor"
+  },
+  {
+    "term": "OPS",
+    "full": "Operativer Betrieb",
+    "category": "operations",
+    "definition": "Alle Abläufe, die den täglichen Kundenservice sicherstellen.",
+    "english": "Operations"
+  },
+  {
+    "term": "BPO",
+    "full": "Auslagerung von Geschäftsprozessen",
+    "category": "operations",
+    "definition": "Ein externer Dienstleister übernimmt Aufgaben wie den telefonischen Kundenservice.",
+    "english": "Business Process Outsourcing"
+  },
+  {
+    "term": "KPI",
+    "full": "Leistungskennzahl",
+    "category": "operations",
+    "definition": "Messgröße für ein konkretes Ziel, etwa Erstlösungsquote oder Kundenzufriedenheit.",
+    "english": "Key Performance Indicator"
+  },
+  {
+    "term": "ROI",
+    "full": "Kapitalrendite",
+    "category": "operations",
+    "definition": "Nettogewinn einer Investition im Verhältnis zu ihren Kosten.",
+    "english": "Return on Investment"
+  },
+  {
+    "term": "CPC",
+    "full": "Kosten pro Kontakt",
+    "category": "operations",
+    "definition": "Gesamte Servicekosten geteilt durch die Zahl der bearbeiteten Kontakte.",
+    "english": "Cost Per Contact"
+  },
+  {
+    "term": "SOP",
+    "full": "Standardarbeitsanweisung",
+    "category": "operations",
+    "definition": "Dokumentierte Schritte, die einen wiederkehrenden Vorgang einheitlich regeln.",
+    "english": "Standard Operating Procedure"
+  },
+  {
+    "term": "SME",
+    "full": "Fachperson",
+    "category": "operations",
+    "definition": "Person mit vertieftem Wissen, die das Team bei komplexen Fragen unterstützt.",
+    "english": "Subject Matter Expert"
+  },
+  {
+    "term": "L1",
+    "full": "Erste Supportstufe",
+    "category": "operations",
+    "definition": "Erste Anlaufstelle für häufige Fragen und einfache Fehlerbehebung.",
+    "english": "Level 1 Support"
+  },
+  {
+    "term": "L2",
+    "full": "Zweite Supportstufe",
+    "category": "operations",
+    "definition": "Fachkräfte bearbeiten Fälle, die die erste Stufe nicht lösen konnte.",
+    "english": "Level 2 Support"
+  },
+  {
+    "term": "L3",
+    "full": "Dritte Supportstufe",
+    "category": "operations",
+    "definition": "Spezialisten lösen besonders komplexe Probleme, oft gemeinsam mit der Entwicklung.",
+    "english": "Level 3 Support"
+  },
+  {
+    "term": "BAU",
+    "full": "Regelbetrieb",
+    "category": "operations",
+    "definition": "Der normale Arbeitsablauf außerhalb von Ausnahmen und Sonderprojekten.",
+    "english": "Business As Usual"
+  },
+  {
+    "term": "PIP",
+    "full": "Plan zur Leistungsverbesserung",
+    "category": "operations",
+    "definition": "Hält konkrete Ziele, Hilfen und Termine für die Überprüfung der Fortschritte fest.",
+    "english": "Performance Improvement Plan"
+  },
+  {
+    "term": "OOH",
+    "full": "Außerhalb der Servicezeiten",
+    "category": "operations",
+    "definition": "Zeitraum, in dem der reguläre Kundendienst geschlossen ist.",
+    "english": "Out of Hours"
+  },
+  {
+    "term": "POC",
+    "full": "Ansprechperson",
+    "category": "operations",
+    "definition": "Benannte Person oder Stelle, an die man sich mit einem Anliegen wendet.",
+    "english": "Point of Contact"
+  },
+  {
+    "term": "T&A",
+    "full": "Zeiterfassung und Anwesenheit",
+    "category": "operations",
+    "definition": "Erfasst Arbeitsbeginn, Arbeitsende, Pausen und Fehlzeiten.",
+    "english": "Time and Attendance"
+  },
+  {
+    "term": "EWS",
+    "full": "Frühwarnsystem",
+    "category": "operations",
+    "definition": "Meldet auffällige Entwicklungen, etwa plötzlich steigende Wartezeiten.",
+    "english": "Early Warning System"
+  },
+  {
+    "term": "RAG",
+    "full": "Ampelstatus",
+    "category": "operations",
+    "definition": "Rot kennzeichnet Handlungsbedarf, Gelb ein Risiko und Grün den Zielbereich.",
+    "english": "Red Amber Green"
+  },
+  {
+    "term": "IVR",
+    "full": "Sprachdialogsystem",
+    "category": "technology",
+    "definition": "Automatisches Telefonmenü, das Sprache oder Tasteneingaben verarbeitet und Anrufe weiterleitet.",
+    "english": "Interactive Voice Response"
+  },
+  {
+    "term": "ACD",
+    "full": "Automatische Anrufverteilung",
+    "category": "technology",
+    "definition": "Verteilt eingehende Anrufe nach Regeln wie Verfügbarkeit, Priorität und Fachwissen.",
+    "english": "Automatic Call Distributor"
+  },
+  {
+    "term": "CTI",
+    "full": "Verknüpfung von Telefon und Computer",
+    "category": "technology",
+    "definition": "Verbindet die Telefonanlage mit Anwendungen, etwa um beim Anruf die Kundenakte zu öffnen.",
+    "english": "Computer Telephony Integration"
+  },
+  {
+    "term": "CRM",
+    "full": "Kundenbeziehungsmanagement",
+    "category": "technology",
+    "definition": "Verwaltet Kundendaten, frühere Kontakte und offene Anliegen an einer Stelle.",
+    "english": "Customer Relationship Management"
+  },
+  {
+    "term": "WFO",
+    "full": "Optimierung des Personaleinsatzes",
+    "category": "technology",
+    "definition": "Verbindet Einsatzplanung, Qualitätsauswertung und Schulungen zur Verbesserung des Betriebs.",
+    "english": "Workforce Optimisation"
+  },
+  {
+    "term": "CCaaS",
+    "full": "Cloudbasiertes Kontaktcenter",
+    "category": "technology",
+    "definition": "Die Kontaktcenter-Plattform wird als Onlinedienst bereitgestellt und vom Anbieter betrieben.",
+    "english": "Contact Centre as a Service"
+  },
+  {
+    "term": "ANI",
+    "full": "Automatische Rufnummernerkennung",
+    "category": "technology",
+    "definition": "Das Netz übermittelt die Rufnummer des eingehenden Anrufs an die Telefonanlage.",
+    "english": "Automatic Number Identification"
+  },
+  {
+    "term": "DNIS",
+    "full": "Erkennung der gewählten Rufnummer",
+    "category": "technology",
+    "definition": "Zeigt, welche Servicenummer gewählt wurde, um den Anruf passend zuzuordnen.",
+    "english": "Dialled Number Identification Service"
+  },
+  {
+    "term": "VOIP",
+    "full": "Internettelefonie",
+    "category": "technology",
+    "definition": "Überträgt Sprache als Datenpakete über IP-Netze.",
+    "english": "Voice Over Internet Protocol"
+  },
+  {
+    "term": "ASR",
+    "full": "Automatische Spracherkennung",
+    "category": "technology",
+    "definition": "Wandelt gesprochene Wörter in Text um.",
+    "english": "Automatic Speech Recognition"
+  },
+  {
+    "term": "NLU",
+    "full": "Verstehen natürlicher Sprache",
+    "category": "technology",
+    "definition": "Ermittelt die Absicht und wichtige Angaben in einer Kundenäußerung.",
+    "english": "Natural Language Understanding"
+  },
+  {
+    "term": "TTS",
+    "full": "Sprachsynthese",
+    "category": "technology",
+    "definition": "Liest geschriebenen Text mit einer künstlich erzeugten Stimme vor.",
+    "english": "Text To Speech"
+  },
+  {
+    "term": "CLI",
+    "full": "Rufnummernanzeige",
+    "category": "technology",
+    "definition": "Zeigt der angerufenen Person die übermittelte Rufnummer an.",
+    "english": "Calling Line Identity"
+  },
+  {
+    "term": "PBX",
+    "full": "Private Telefonanlage",
+    "category": "technology",
+    "definition": "Verbindet interne Nebenstellen miteinander und mit dem öffentlichen Telefonnetz.",
+    "english": "Private Branch Exchange"
+  },
+  {
+    "term": "API",
+    "full": "Programmierschnittstelle",
+    "category": "technology",
+    "definition": "Festgelegte Regeln, über die Anwendungen Daten austauschen oder Funktionen aufrufen.",
+    "english": "Application Programming Interface"
+  },
+  {
+    "term": "DIALLER",
+    "full": "Vorausschauendes Wählsystem",
+    "category": "technology",
+    "definition": "Wählt automatisch Nummern anhand der erwarteten Verfügbarkeit von Mitarbeitenden.",
+    "english": "Predictive Dialler"
+  },
+  {
+    "term": "WHISPER",
+    "full": "Verdeckte Gesprächshilfe",
+    "category": "technology",
+    "definition": "Die Teamleitung gibt während des Gesprächs Hinweise, die nur die Servicekraft hört.",
+    "english": "Agent Whisper"
+  },
+  {
+    "term": "BARGE",
+    "full": "Gesprächsbeitritt",
+    "category": "technology",
+    "definition": "Eine Führungskraft schaltet sich ins Gespräch ein und spricht mit beiden Seiten.",
+    "english": "Call Barging"
+  },
+  {
+    "term": "SSO",
+    "full": "Einmalanmeldung",
+    "category": "technology",
+    "definition": "Eine Anmeldung ermöglicht den Zugriff auf mehrere verbundene Anwendungen.",
+    "english": "Single Sign-On"
+  },
+  {
+    "term": "AUX",
+    "full": "Abwesenheitscode",
+    "category": "callhandling",
+    "definition": "Zeigt, warum eine angemeldete Person keine Anrufe annimmt, etwa wegen einer Pause.",
+    "english": "Auxiliary Code"
+  },
+  {
+    "term": "HOLD",
+    "full": "Haltezeit",
+    "category": "callhandling",
+    "definition": "Zeit, in der ein verbundenes Gespräch auf Halten gestellt ist.",
+    "english": "Hold Time"
+  },
+  {
+    "term": "XFER",
+    "full": "Weiterleitung",
+    "category": "callhandling",
+    "definition": "Übergabe eines laufenden Kontakts an eine andere Person oder Warteschlange.",
+    "english": "Transfer"
+  },
+  {
+    "term": "WARM",
+    "full": "Weiterleitung mit Rücksprache",
+    "category": "callhandling",
+    "definition": "Vor der Übergabe erläutert die erste Servicekraft der nächsten das Anliegen.",
+    "english": "Warm Transfer"
+  },
+  {
+    "term": "BLIND",
+    "full": "Direkte Weiterleitung",
+    "category": "callhandling",
+    "definition": "Übergabe ohne vorherige Rücksprache mit der empfangenden Person.",
+    "english": "Blind Transfer"
+  },
+  {
+    "term": "CONF",
+    "full": "Telefonkonferenz",
+    "category": "callhandling",
+    "definition": "Drei oder mehr Personen nehmen gleichzeitig am Gespräch teil.",
+    "english": "Conference Call"
+  },
+  {
+    "term": "CB",
+    "full": "Rückruf",
+    "category": "callhandling",
+    "definition": "Das Team ruft den Kunden später zurück, etwa statt ihn in der Warteschlange zu halten.",
+    "english": "Callback"
+  },
+  {
+    "term": "ESCAL",
+    "full": "Eskalation",
+    "category": "callhandling",
+    "definition": "Ein Fall geht an eine Stelle mit mehr Befugnissen oder Fachwissen.",
+    "english": "Escalation"
+  },
+  {
+    "term": "OB",
+    "full": "Ausgehender Anruf",
+    "category": "callhandling",
+    "definition": "Das Serviceteam ruft einen Kunden an.",
+    "english": "Outbound"
+  },
+  {
+    "term": "IB",
+    "full": "Eingehender Anruf",
+    "category": "callhandling",
+    "definition": "Ein Kunde ruft beim Serviceteam an.",
+    "english": "Inbound"
+  },
+  {
+    "term": "DDI",
+    "full": "Durchwahl",
+    "category": "callhandling",
+    "definition": "Externe Anrufer erreichen eine Nebenstelle direkt ohne Vermittlung.",
+    "english": "Direct Dial In"
+  },
+  {
+    "term": "DND",
+    "full": "Bitte nicht stören",
+    "category": "callhandling",
+    "definition": "Status, der eingehende Anrufe oder Benachrichtigungen vorübergehend unterdrückt.",
+    "english": "Do Not Disturb"
+  },
+  {
+    "term": "BLENDED",
+    "full": "Kombinierter Telefondienst",
+    "category": "callhandling",
+    "definition": "Eine Servicekraft bearbeitet sowohl eingehende als auch ausgehende Anrufe.",
+    "english": "Blended Agent"
+  },
+  {
+    "term": "L&D",
+    "full": "Aus- und Weiterbildung",
+    "category": "training",
+    "definition": "Programme zum Aufbau und zur Vertiefung beruflicher Kenntnisse und Fähigkeiten.",
+    "english": "Learning and Development"
+  },
+  {
+    "term": "OJT",
+    "full": "Lernen am Arbeitsplatz",
+    "category": "training",
+    "definition": "Neue Aufgaben werden unter Anleitung im Arbeitsalltag eingeübt.",
+    "english": "On the Job Training"
+  },
+  {
+    "term": "NESTING",
+    "full": "Betreute Einarbeitung",
+    "category": "training",
+    "definition": "Nach der Schulung bearbeiten neue Mitarbeitende erste echte Kontakte mit enger Betreuung.",
+    "english": "Nesting Period"
+  },
+  {
+    "term": "TTP",
+    "full": "Zeit bis zur Einsatzreife",
+    "category": "training",
+    "definition": "Dauer vom Beginn der Einarbeitung bis zum Erreichen der erwarteten Leistung.",
+    "english": "Time To Proficiency"
+  },
+  {
+    "term": "1-2-1",
+    "full": "Einzelgespräch",
+    "category": "training",
+    "definition": "Regelmäßiger Austausch zwischen Führungskraft und Teammitglied über Ziele und Unterstützungsbedarf.",
+    "english": "One to One"
+  },
+  {
+    "term": "PDR",
+    "full": "Leistungs- und Entwicklungsgespräch",
+    "category": "training",
+    "definition": "Gemeinsamer Rückblick auf Ergebnisse und Planung der nächsten Entwicklungsschritte.",
+    "english": "Performance and Development Review"
+  },
+  {
+    "term": "PDP",
+    "full": "Persönlicher Entwicklungsplan",
+    "category": "training",
+    "definition": "Hält Lernziele, Maßnahmen und Fristen für die berufliche Entwicklung fest.",
+    "english": "Personal Development Plan"
+  },
+  {
+    "term": "ROE",
+    "full": "Handlungsregeln",
+    "category": "training",
+    "definition": "Legen Tonfall, Befugnisse, Eskalationsgründe und unzulässige Handlungen fest.",
+    "english": "Rules of Engagement"
+  },
+  {
+    "term": "GDPR",
+    "full": "Datenschutz-Grundverordnung",
+    "category": "compliance",
+    "definition": "EU-Verordnung zum Schutz personenbezogener Daten und zu den Rechten betroffener Personen.",
+    "english": "General Data Protection Regulation"
+  },
+  {
+    "term": "PCI",
+    "full": "Zahlungskartenbranche",
+    "category": "compliance",
+    "definition": "Der Sicherheitsstandard PCI DSS regelt den Schutz von Zahlungskartendaten.",
+    "english": "Payment Card Industry"
+  },
+  {
+    "term": "FCA",
+    "full": "Britische Finanzaufsicht",
+    "category": "compliance",
+    "definition": "Behörde, die das Geschäftsverhalten von Finanzdienstleistern im Vereinigten Königreich beaufsichtigt.",
+    "english": "Financial Conduct Authority"
+  },
+  {
+    "term": "TCF",
+    "full": "Faire Kundenbehandlung",
+    "category": "compliance",
+    "definition": "Grundsatz der britischen Finanzaufsicht für faire Ergebnisse und verständliche Kundeninformationen.",
+    "english": "Treating Customers Fairly"
+  },
+  {
+    "term": "DPA",
+    "full": "Britisches Datenschutzgesetz",
+    "category": "compliance",
+    "definition": "Regelt in Großbritannien den Umgang mit personenbezogenen Daten ergänzend zur britischen DSGVO.",
+    "english": "Data Protection Act"
+  },
+  {
+    "term": "DNCR",
+    "full": "Werbeanruf-Sperrliste",
+    "category": "compliance",
+    "definition": "Verzeichnis von Rufnummern, die nach den geltenden Regeln von Werbeanrufen auszunehmen sind.",
+    "english": "Do Not Call Registry"
+  },
+  {
+    "term": "PII",
+    "full": "Personenbezogene Angaben",
+    "category": "compliance",
+    "definition": "Informationen, mit denen sich eine Person direkt oder indirekt identifizieren lässt.",
+    "english": "Personally Identifiable Information"
+  },
+  {
+    "term": "DEAD AIR",
+    "full": "Unangekündigte Stille",
+    "category": "jargon",
+    "definition": "Längere Gesprächspause ohne Erklärung, in der der Kunde nicht weiß, was gerade passiert.",
+    "english": "Dead Air"
+  },
+  {
+    "term": "CALL FLOW",
+    "full": "Gesprächsablauf",
+    "category": "jargon",
+    "definition": "Übliche Schritte von der Begrüßung über die Klärung des Anliegens bis zum Abschluss.",
+    "english": "Call Flow"
+  },
+  {
+    "term": "SCREEN POP",
+    "full": "Automatische Kundenanzeige",
+    "category": "jargon",
+    "definition": "Beim Eingang eines Kontakts öffnet das System automatisch passende Kundendaten.",
+    "english": "Screen Pop"
+  },
+  {
+    "term": "QUEUE",
+    "full": "Warteschlange",
+    "category": "jargon",
+    "definition": "Gruppe von Kontakten, die auf die nächste passende Servicekraft warten.",
+    "english": "Queue"
+  },
+  {
+    "term": "SKILL",
+    "full": "Kompetenzgruppe",
+    "category": "jargon",
+    "definition": "Team mit gemeinsamen Fähigkeiten, etwa einer Sprache oder Produktkenntnis, dem passende Anfragen zugeteilt werden.",
+    "english": "Skill Group"
+  },
+  {
+    "term": "FLOOR",
+    "full": "Servicebereich",
+    "category": "jargon",
+    "definition": "Arbeitsbereich, in dem das Team die Kundenkontakte bearbeitet.",
+    "english": "The Floor"
+  },
+  {
+    "term": "CHERRY PICKING",
+    "full": "Gezieltes Herauspicken",
+    "category": "jargon",
+    "definition": "Einfache Fälle werden bevorzugt, während komplizierte Aufgaben anderen überlassen bleiben.",
+    "english": "Cherry Picking"
+  },
+  {
+    "term": "WRAP",
+    "full": "Abschlusszeit",
+    "category": "jargon",
+    "definition": "Zeit nach einem Gespräch, um Notizen zu ergänzen und den Vorgang abzuschließen.",
+    "english": "Wrap Time"
+  },
+  {
+    "term": "HOT TRANSFER",
+    "full": "Persönliche Übergabe",
+    "category": "jargon",
+    "definition": "Die erste Servicekraft bleibt in der Leitung, bis sie den Kunden der nächsten vorgestellt hat.",
+    "english": "Hot Transfer"
+  },
+  {
+    "term": "NESTING",
+    "full": "Begleiteter Praxiseinstieg",
+    "category": "jargon",
+    "definition": "Branchenbegriff für erste echte Kundengespräche mit direkter Unterstützung erfahrener Kollegen.",
+    "english": "Nesting"
+  }
+]

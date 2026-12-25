@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "company": "Concentrix",
+    "location": "Istanbul, TR",
+    "rating": 3.8,
+    "scores": {
+      "management": 3.5,
+      "salary": 3.2,
+      "remote": 4.0,
+      "wlb": 3.8,
+      "growth": 3.5
+    },
+    "pros": "Good training programs. International clients give great exposure. Remote options available.",
+    "cons": "High turnover. AHT pressure is relentless. Pay could be better for the workload.",
+    "role": "Inbound Agent",
+    "tenure": "2 years",
+    "date": "Mar 2026",
+    "recommended": true,
+    "source": "community"
+  },
+  {
+    "id": 2,
+    "company": "Teleperformance",
+    "location": "Ankara, TR",
+    "rating": 3.2,
+    "scores": {
+      "management": 2.8,
+      "salary": 3.0,
+      "remote": 3.5,
+      "wlb": 3.0,
+      "growth": 3.2
+    },
+    "pros": "Stable company, always hiring. Good benefits. You learn fast under pressure.",
+    "cons": "Management varies wildly by TL. QA scoring feels inconsistent. Burnout is real here.",
+    "role": "Team Lead",
+    "tenure": "3 years",
+    "date": "Feb 2026",
+    "recommended": false,
+    "source": "community"
+  },
+  {
+    "id": 3,
+    "company": "Vodafone Turkey",
+    "location": "Istanbul, TR",
+    "rating": 4.2,
+    "scores": {
+      "management": 4.0,
+      "salary": 4.3,
+      "remote": 3.8,
+      "wlb": 4.0,
+      "growth": 4.5
+    },
+    "pros": "Excellent pay for the industry. Real career progression. Management actually listens.",
+    "cons": "High expectations. Customer escalations can be intense. Shift work is tough.",
+    "role": "CX Specialist",
+    "tenure": "4 years",
+    "date": "Mar 2026",
+    "recommended": true,
+    "source": "community"
+  },
+  {
+    "id": 4,
+    "company": "Foundever",
+    "location": "Remote, TR",
+    "rating": 3.5,
+    "scores": {
+      "management": 3.3,
+      "salary": 3.0,
+      "remote": 4.8,
+      "wlb": 4.0,
+      "growth": 3.0
+    },
+    "pros": "Fully remote is a genuine life upgrade. Flexible hours. Equipment provided.",
+    "cons": "Salary lags. Career growth limited remotely. Tech issues weekly.",
+    "role": "Remote Support Agent",
+    "tenure": "1.5 years",
+    "date": "Jan 2026",
+    "recommended": true,
+    "source": "community"
+  },
+  {
+    "id": 5,
+    "company": "TTEC",
+    "location": "Izmir, TR",
+    "rating": 3.6,
+    "scores": {
+      "management": 3.5,
+      "salary": 3.4,
+      "remote": 3.2,
+      "wlb": 3.5,
+      "growth": 3.8
+    },
+    "pros": "Good team culture. Training is thorough. Clear KPI targets.",
+    "cons": "Building is old. Systems are slow. Weekend shifts mandatory first year.",
+    "role": "Technical Support Agent",
+    "tenure": "2.5 years",
+    "date": "Feb 2026",
+    "recommended": true,
+    "source": "community"
+  },
+  {
+    "id": 6,
+    "company": "Trendyol",
+    "location": "Istanbul, TR",
+    "rating": 4.5,
+    "scores": {
+      "management": 4.3,
+      "salary": 4.6,
+      "remote": 4.2,
+      "wlb": 4.0,
+      "growth": 4.8
+    },
+    "pros": "Tech company energy in a CC role. Pay is exceptional. Fast promotion track. Modern tools.",
+    "cons": "Volume spikes brutal during campaigns. High performance bar constantly.",
+    "role": "CX Specialist",
+    "tenure": "2 years",
+    "date": "Mar 2026",
+    "recommended": true,
+    "source": "community"
+  },
+  {
+    "id": 7,
+    "company": "Concentrix",
+    "location": "Global — 56,741 reviews",
+    "rating": 3.9,
+    "scores": {
+      "management": 3.7,
+      "salary": 3.6,
+      "remote": 3.8,
+      "wlb": 3.6,
+      "growth": 3.7
+    },
+    "pros": "Work from home options. Supportive TLs. Paid training. Easy onboarding.",
+    "cons": "Pay does not reflect workload. Micromanagement common. High turnover. Career progression slow.",
+    "role": "Aggregated from 56,741 employee reviews",
+    "tenure": "Various",
+    "date": "Mar 2026",
+    "recommended": true,
+    "source": "glassdoor"
+  },
+  {
+    "id": 8,
+    "company": "Teleperformance",
+    "location": "Global — 72,273 reviews",
+    "rating": 4.0,
+    "scores": {
+      "management": 3.8,
+      "salary": 3.7,
+      "remote": 4.1,
+      "wlb": 3.8,
+      "growth": 3.9
+    },
+    "pros": "Great Place to Work certified. Strong training. International opportunities. Core values practiced.",
+    "cons": "Back-to-back sessions draining. Support quality varies by account. Scheduling rigid.",
+    "role": "Aggregated from 72,273 employee reviews",
+    "tenure": "Various",
+    "date": "Mar 2026",
+    "recommended": true,
+    "source": "glassdoor"
+  },
+  {
+    "id": 9,
+    "company": "Foundever",
+    "location": "Global — 12,400 reviews",
+    "rating": 3.4,
+    "scores": {
+      "management": 3.2,
+      "salary": 3.1,
+      "remote": 4.2,
+      "wlb": 3.5,
+      "growth": 3.0
+    },
+    "pros": "Remote work genuine perk. Good for entry level. Diverse client base.",
+    "cons": "Pay below industry average. Career growth ceiling low. Tech issues frequent remotely.",
+    "role": "Aggregated from 12,400 employee reviews",
+    "tenure": "Various",
+    "date": "Mar 2026",
+    "recommended": false,
+    "source": "glassdoor"
+  },
+  {
+    "id": 10,
+    "company": "TTEC",
+    "location": "Global — 8,200 reviews",
+    "rating": 3.5,
+    "scores": {
+      "management": 3.3,
+      "salary": 3.2,
+      "remote": 3.8,
+      "wlb": 3.4,
+      "growth": 3.1
+    },
+    "pros": "Company reputation is well known. Good initial training. Some accounts have great culture.",
+    "cons": "Commission promises often delayed. BPO structure prioritizes margins. High turnover.",
+    "role": "Aggregated from 8,200 employee reviews",
+    "tenure": "Various",
+    "date": "Mar 2026",
+    "recommended": false,
+    "source": "glassdoor"
+  },
+  {
+    "id": 11,
+    "company": "Alorica",
+    "location": "Global — 14,500 reviews",
+    "rating": 3.3,
+    "scores": {
+      "management": 3.1,
+      "salary": 3.0,
+      "remote": 3.5,
+      "wlb": 3.2,
+      "growth": 3.0
+    },
+    "pros": "Entry level friendly. High volume gives experience fast. US-based operations strong.",
+    "cons": "Pay is low. High turnover. Management inconsistency across sites. Limited growth path.",
+    "role": "Aggregated from 14,500 employee reviews",
+    "tenure": "Various",
+    "date": "Mar 2026",
+    "recommended": false,
+    "source": "glassdoor"
+  }
+]

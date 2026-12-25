@@ -1,0 +1,32 @@
+[
+  {
+    "id": "AHTsurvivor",
+    "icon": "⏱",
+    "label": "AHT & Call Times"
+  },
+  {
+    "id": "QAfeedback",
+    "icon": "🔍",
+    "label": "QA & Scoring"
+  },
+  {
+    "id": "WFMwoes",
+    "icon": "📅",
+    "label": "WFM & Scheduling"
+  },
+  {
+    "id": "ScriptKiller",
+    "icon": "📋",
+    "label": "Scripts & Templates"
+  },
+  {
+    "id": "SilentCalls",
+    "icon": "🔇",
+    "label": "Silent Calls & Welfare"
+  },
+  {
+    "id": "HoldMusicPTSD",
+    "icon": "🎵",
+    "label": "CC Life & Culture"
+  }
+]

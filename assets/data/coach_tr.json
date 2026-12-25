@@ -1,0 +1,58 @@
+[
+  {
+    "topic": "Görüşmeyi açma",
+    "coach": "Karen",
+    "title": "Kalite uzmanı · 12 yıl deneyim",
+    "message": "Açık bir selamlama güven verir. Şirketini ve kendini tanıt, ardından arama nedenini sor.",
+    "tip": "Sesli prova yap: “[Şirket] adına merhaba, ben [Ad]. Size nasıl yardımcı olabilirim?”"
+  },
+  {
+    "topic": "Sessizliği yönetme",
+    "coach": "Marcus",
+    "title": "Takım lideri · 8 yıl deneyim",
+    "message": "Bir bilgiyi kontrol ederken müşteri hâlâ hatta olup olmadığını bilemez.",
+    "tip": "“Şimdi hesabınızı açıyorum. Bir an beklemenizi rica ediyorum.”"
+  },
+  {
+    "topic": "Empati kurma",
+    "coach": "Karen",
+    "title": "Kalite uzmanı · 12 yıl deneyim",
+    "message": "Sorunun müşteriyi nasıl etkilediğini anladığını göster.",
+    "tip": "“Bu konu için üç kez aramak zorunda kalmanız gerçekten yorucu olmalı.”"
+  },
+  {
+    "topic": "Görüşmeyi yönlendirme",
+    "coach": "Diana",
+    "title": "Operasyon müdürü · 15 yıl deneyim",
+    "message": "Konuyu özetle ve kısa bir soruyla bir sonraki adıma geç.",
+    "tip": "“Kontrol edebilmem için fatura tarihini paylaşabilir misiniz?”"
+  },
+  {
+    "topic": "Görüşmeyi kapatma",
+    "coach": "Marcus",
+    "title": "Takım lideri · 8 yıl deneyim",
+    "message": "Müşterinin sonraki adımı anlayarak görüşmeden ayrılması önemlidir.",
+    "tip": "Çözümü özetle, süreyi belirt ve başka sorusu olup olmadığını sor."
+  },
+  {
+    "topic": "Öfkeli müşteriler",
+    "coach": "Karen",
+    "title": "Kalite uzmanı · 12 yıl deneyim",
+    "message": "Sakin kal ve sözünü kesmeden dinle. Çözümü anlatmadan önce duygusunu anladığını göster.",
+    "tip": "“Konunun aciliyetini anlıyorum. Bugün ne yapabileceğimize hemen bakıyorum.”"
+  },
+  {
+    "topic": "Çağrı sonrası işlemler",
+    "coach": "Diana",
+    "title": "Operasyon müdürü · 15 yıl deneyim",
+    "message": "Notlarını başka bir çalışanın konuyu hemen devralabileceği şekilde yaz.",
+    "tip": "Arama nedenini, yapılan işlemleri, sonraki adımı ve tarihini kaydet."
+  },
+  {
+    "topic": "Sessiz çağrılar",
+    "coach": "Marcus",
+    "title": "Takım lideri · 8 yıl deneyim",
+    "message": "Sessizlik teknik bir sorundan veya acil bir durumdan kaynaklanabilir. Dikkatli ol.",
+    "tip": "Sakin konuş, bir tuşa basarak yanıt vermeyi öner ve güvenlik prosedürünü uygula."
+  }
+]
